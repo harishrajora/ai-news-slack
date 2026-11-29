@@ -8,23 +8,13 @@
   "Gemini": 1795703105.706529,
   "Google AI": 1795666768.667226,
   "Google DeepMind": 1795666768.667226,
-  "Hacker News": 1795922022.527279,
+  "Hacker News": 1795955297.044771,
   "Hugging Face": 1795922022.527279,
   "OpenAI": 1795756699.781498,
   "OpenAI Codex": 1795543970.474686,
   "Perplexity": 1795793416.216858
  },
  "recent": [
-  {
-   "title": "can ai help scientists identify promising drug candidates",
-   "ts": 1795332128.290934,
-   "url": "openai.com/index/introducing-medchembench"
-  },
-  {
-   "title": "us secs nvidia probe is examining potential accounting issues  sources",
-   "ts": 1795332128.290934,
-   "url": "marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627"
-  },
   {
    "title": "combatting adversarial distillation",
    "ts": 1795361806.395979,
@@ -214,6 +204,16 @@
    "title": "openai may be in cost control mode",
    "ts": 1795922022.527279,
    "url": "micjm.com/blog/openai-is-in-cost-control-mode"
+  },
+  {
+   "title": "amdspecific fork of llamacpp",
+   "ts": 1795955297.044771,
+   "url": "devnull.land/amd-specific-llama-cpp"
+  },
+  {
+   "title": "claude sabotaging ml research tasks",
+   "ts": 1795955297.044771,
+   "url": "twitter.com/realastropulse/status/2126119408997466389"
   }
  ],
  "seen": {
@@ -1682,8 +1682,8 @@
    "https://deepmind.google/blog/googles-year-in-review-8-areas-with-research-breakthroughs-in-2025/"
   ],
   "Hacker News": [
-   "50652527",
-   "50651117"
+   "50664325",
+   "50657265"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/video-trainium3",
