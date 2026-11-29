@@ -8,23 +8,13 @@
   "Gemini": 1795703105.706529,
   "Google AI": 1795666768.667226,
   "Google DeepMind": 1795666768.667226,
-  "Hacker News": 1795955297.044771,
+  "Hacker News": 1795985444.827291,
   "Hugging Face": 1795922022.527279,
   "OpenAI": 1795756699.781498,
   "OpenAI Codex": 1795543970.474686,
   "Perplexity": 1795793416.216858
  },
  "recent": [
-  {
-   "title": "combatting adversarial distillation",
-   "ts": 1795361806.395979,
-   "url": "openai.com/index/combatting-adversarial-distillation"
-  },
-  {
-   "title": "87 of the anthropic power will come from gas and 11 from coal in 2028",
-   "ts": 1795361806.395979,
-   "url": "betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power"
-  },
   {
    "title": "perplexity and intelligence",
    "ts": 1795382080.679504,
@@ -214,6 +204,16 @@
    "title": "claude sabotaging ml research tasks",
    "ts": 1795955297.044771,
    "url": "twitter.com/realastropulse/status/2126119408997466389"
+  },
+  {
+   "title": "states sue spacex to stop grok from generating child sex images revenge porn",
+   "ts": 1795985444.827291,
+   "url": "oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
+  },
+  {
+   "title": "does task framing change how claude code works a preliminary study",
+   "ts": 1795985444.827291,
+   "url": "xinyadu.github.io/blog/claude-code-sabotage.html"
   }
  ],
  "seen": {
@@ -1682,8 +1682,9 @@
    "https://deepmind.google/blog/googles-year-in-review-8-areas-with-research-breakthroughs-in-2025/"
   ],
   "Hacker News": [
-   "50664325",
-   "50657265"
+   "50676390",
+   "50670855",
+   "50664325"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/video-trainium3",
