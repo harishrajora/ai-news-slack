@@ -8,23 +8,13 @@
   "Gemini": 1795703105.706529,
   "Google AI": 1795666768.667226,
   "Google DeepMind": 1795666768.667226,
-  "Hacker News": 1795905280.855322,
-  "Hugging Face": 1795905280.855322,
+  "Hacker News": 1795922022.527279,
+  "Hugging Face": 1795922022.527279,
   "OpenAI": 1795756699.781498,
   "OpenAI Codex": 1795543970.474686,
   "Perplexity": 1795793416.216858
  },
  "recent": [
-  {
-   "title": "nasdaq erases all 2026 gains as ai selloff dampens anthropics second day",
-   "ts": 1795306562.273082,
-   "url": "theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off"
-  },
-  {
-   "title": "hebbia sees improvements in financial research with gpt6 astra",
-   "ts": 1795306562.273082,
-   "url": "openai.com/business/customer-stories/hebbia"
-  },
   {
    "title": "can ai help scientists identify promising drug candidates",
    "ts": 1795332128.290934,
@@ -214,6 +204,16 @@
    "title": "openai cuts gpt62 usage astra hits limits 40 faster sol 25 faster",
    "ts": 1795905280.855322,
    "url": "twitter.com/thsottiaux/status/2125784147889393806"
+  },
+  {
+   "title": "taking trainium3 to the track generating videos with ltx25",
+   "ts": 1795922022.527279,
+   "url": "huggingface.co/blog/video-trainium3"
+  },
+  {
+   "title": "openai may be in cost control mode",
+   "ts": 1795922022.527279,
+   "url": "micjm.com/blog/openai-is-in-cost-control-mode"
   }
  ],
  "seen": {
@@ -1682,9 +1682,11 @@
    "https://deepmind.google/blog/googles-year-in-review-8-areas-with-research-breakthroughs-in-2025/"
   ],
   "Hacker News": [
+   "50652527",
    "50651117"
   ],
   "Hugging Face": [
+   "https://huggingface.co/blog/video-trainium3",
    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
    "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
    "https://huggingface.co/blog/training-swarms",
