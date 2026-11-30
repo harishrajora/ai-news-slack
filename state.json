@@ -8,18 +8,13 @@
   "Gemini": 1795703105.706529,
   "Google AI": 1795666768.667226,
   "Google DeepMind": 1795666768.667226,
-  "Hacker News": 1795985444.827291,
+  "Hacker News": 1796006259.599363,
   "Hugging Face": 1795922022.527279,
   "OpenAI": 1795756699.781498,
   "OpenAI Codex": 1795543970.474686,
   "Perplexity": 1795793416.216858
  },
  "recent": [
-  {
-   "title": "perplexity and intelligence",
-   "ts": 1795382080.679504,
-   "url": "openai.com/index/perplexity-and-intelligence"
-  },
   {
    "title": "show hn i built a game where you are an llms subagent",
    "ts": 1795430346.794792,
@@ -214,6 +209,16 @@
    "title": "does task framing change how claude code works a preliminary study",
    "ts": 1795985444.827291,
    "url": "xinyadu.github.io/blog/claude-code-sabotage.html"
+  },
+  {
+   "title": "gguf llm models with hidden malware on hugging face reached 2400 victims",
+   "ts": 1796006259.599363,
+   "url": "malspark.com/blog/malicious-gguf-models-hugging-face"
+  },
+  {
+   "title": "google account banned due to gemini usage",
+   "ts": 1796006259.599363,
+   "url": "twitter.com/complex_maths/status/2126864616538165581"
   }
  ],
  "seen": {
@@ -1682,6 +1687,8 @@
    "https://deepmind.google/blog/googles-year-in-review-8-areas-with-research-breakthroughs-in-2025/"
   ],
   "Hacker News": [
+   "50687973",
+   "50676752",
    "50676390",
    "50670855",
    "50664325"
@@ -4259,10 +4266,17 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-07-31-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-30-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-29",
+   "https://developers.openai.com/codex/changelog/#github-release-361463950",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-27-mobile",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-23-app",
+   "https://developers.openai.com/codex/changelog/#github-release-357545274",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-20-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-356112050",
+   "https://developers.openai.com/codex/changelog/#github-release-354839089",
+   "https://developers.openai.com/codex/changelog/#github-release-353578290",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-13-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-352954174",
+   "https://developers.openai.com/codex/changelog/#github-release-352930553",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-09-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-06-mobile",
    "https://developers.openai.com/codex/changelog/#codex-2026-06-25",
