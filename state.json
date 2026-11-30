@@ -8,18 +8,13 @@
   "Gemini": 1795703105.706529,
   "Google AI": 1795666768.667226,
   "Google DeepMind": 1795666768.667226,
-  "Hacker News": 1796006259.599363,
-  "Hugging Face": 1795922022.527279,
+  "Hacker News": 1796044922.284121,
+  "Hugging Face": 1796044922.284121,
   "OpenAI": 1795756699.781498,
   "OpenAI Codex": 1795543970.474686,
   "Perplexity": 1795793416.216858
  },
  "recent": [
-  {
-   "title": "show hn i built a game where you are an llms subagent",
-   "ts": 1795430346.794792,
-   "url": "github.com/gulivan/worker755"
-  },
   {
    "title": "zero data retention with enterprise frontier safeguards is now in beta",
    "ts": 1795473235.608298,
@@ -219,6 +214,16 @@
    "title": "google account banned due to gemini usage",
    "ts": 1796006259.599363,
    "url": "twitter.com/complex_maths/status/2126864616538165581"
+  },
+  {
+   "title": "edge ai in wonderland",
+   "ts": 1796044922.284121,
+   "url": "huggingface.co/blog/arm/edge-ai-in-wonderland"
+  },
+  {
+   "title": "nvidia seeded pirated books and shared them with adobe authors allege",
+   "ts": 1796044922.284121,
+   "url": "torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege"
   }
  ],
  "seen": {
@@ -1687,13 +1692,14 @@
    "https://deepmind.google/blog/googles-year-in-review-8-areas-with-research-breakthroughs-in-2025/"
   ],
   "Hacker News": [
+   "50689389",
    "50687973",
    "50676752",
    "50676390",
-   "50670855",
-   "50664325"
+   "50670855"
   ],
   "Hugging Face": [
+   "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
    "https://huggingface.co/blog/video-trainium3",
    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
    "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
