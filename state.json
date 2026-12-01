@@ -2,10 +2,10 @@
  "last_post": {
   "Anthropic": 1795193684.459792,
   "Claude Blog": 1795734898.568126,
-  "Claude Code": 1795702734.520487,
+  "Claude Code": 1796117424.71622,
   "Claude Platform": 1796098119.396658,
   "Cohere Blog": 1796117336.827345,
-  "Gemini": 1795703105.706529,
+  "Gemini": 1796117424.71622,
   "Google AI": 1796117336.827345,
   "Google DeepMind": 1795666768.667226,
   "Hacker News": 1796044922.284121,
@@ -225,6 +225,16 @@
    "title": "were rolling out a new model training control for search services history",
    "ts": 1796117336.827345,
    "url": "blog.google/products-and-platforms/products/search/search-services-history-controls"
+  },
+  {
+   "title": "v21333",
+   "ts": 1796117424.71622,
+   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.333"
+  },
+  {
+   "title": "how agents are reshaping software engineering",
+   "ts": 1796117424.71622,
+   "url": "blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan"
   }
  ],
  "seen": {
@@ -855,6 +865,7 @@
    "https://claude.com/blog/claude-2-amazon-bedrock"
   ],
   "Claude Code": [
+   "tag:github.com,2008:Repository/937253475/v2.1.333",
    "tag:github.com,2008:Repository/937253475/v2.1.332",
    "tag:github.com,2008:Repository/937253475/v2.1.331",
    "tag:github.com,2008:Repository/937253475/v2.1.330",
@@ -1550,6 +1561,7 @@
    "https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2"
   ],
   "Gemini": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
    "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
