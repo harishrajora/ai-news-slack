@@ -4,9 +4,9 @@
   "Claude Blog": 1795734898.568126,
   "Claude Code": 1795702734.520487,
   "Claude Platform": 1796098119.396658,
-  "Cohere Blog": 1795501253.408728,
+  "Cohere Blog": 1796117336.827345,
   "Gemini": 1795703105.706529,
-  "Google AI": 1795666768.667226,
+  "Google AI": 1796117336.827345,
   "Google DeepMind": 1795666768.667226,
   "Hacker News": 1796044922.284121,
   "Hugging Face": 1796044922.284121,
@@ -16,16 +16,6 @@
   "Perplexity": 1795793416.216858
  },
  "recent": [
-  {
-   "title": "finding faster quantum algorithms with agents and formal verification",
-   "ts": 1795501253.408728,
-   "url": "deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
-  },
-  {
-   "title": "ai readiness assessment is your enterprise prepared",
-   "ts": 1795501253.408728,
-   "url": "cohere.com/blog/ai-readiness-assessment"
-  },
   {
    "title": "codex app",
    "ts": 1795543970.474686,
@@ -225,6 +215,16 @@
    "title": "claude platform release notes  november 30 2026",
    "ts": 1796098119.396658,
    "url": "platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience"
+  },
+  {
+   "title": "what is an agent harness and why does it matter",
+   "ts": 1796117336.827345,
+   "url": "cohere.com/blog/what-is-an-agent-harness"
+  },
+  {
+   "title": "were rolling out a new model training control for search services history",
+   "ts": 1796117336.827345,
+   "url": "blog.google/products-and-platforms/products/search/search-services-history-controls"
   }
  ],
  "seen": {
@@ -1121,6 +1121,7 @@
    "https://docs.cohere.com/changelog/larger-representation-models"
   ],
   "Cohere Blog": [
+   "https://cohere.com/blog/what-is-an-agent-harness",
    "https://cohere.com/blog/ai-readiness-assessment",
    "https://cohere.com/blog/crunchbase-in-north",
    "https://cohere.com/blog/video-intelligence-preview",
@@ -1569,6 +1570,7 @@
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
   ],
   "Google AI": [
+   "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
    "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
    "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -4279,7 +4281,6 @@
    "https://developers.openai.com/codex/changelog/#github-release-353578290",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-13-mobile",
    "https://developers.openai.com/codex/changelog/#github-release-352954174",
-   "https://developers.openai.com/codex/changelog/#github-release-352930553",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-09-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-06-mobile",
    "https://developers.openai.com/codex/changelog/#codex-2026-06-25",
