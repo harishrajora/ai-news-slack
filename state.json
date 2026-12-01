@@ -1,7 +1,7 @@
 {
  "last_post": {
   "Anthropic": 1795193684.459792,
-  "Claude Blog": 1795734898.568126,
+  "Claude Blog": 1796117494.459414,
   "Claude Code": 1796117424.71622,
   "Claude Platform": 1796098119.396658,
   "Cohere Blog": 1796117336.827345,
@@ -11,7 +11,7 @@
   "Hacker News": 1796044922.284121,
   "Hugging Face": 1796044922.284121,
   "Mistral AI": 1796098119.396658,
-  "OpenAI": 1795756699.781498,
+  "OpenAI": 1796117494.459414,
   "OpenAI Codex": 1795543970.474686,
   "Perplexity": 1795793416.216858
  },
@@ -235,6 +235,16 @@
    "title": "how agents are reshaping software engineering",
    "ts": 1796117424.71622,
    "url": "blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan"
+  },
+  {
+   "title": "claude projects are now in beta on team and enterprise plans",
+   "ts": 1796117494.459414,
+   "url": "claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+  },
+  {
+   "title": "people must remain in control of the future",
+   "ts": 1796117494.459414,
+   "url": "openai.com/index/people-must-remain-in-control-of-the-future"
   }
  ],
  "seen": {
@@ -531,6 +541,7 @@
    "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
   ],
   "Claude Blog": [
+   "https://claude.com/blog/claude-projects-beta-on-team-and-enterprise",
    "https://www.anthropic.com/research/migrating-api-to-rust",
    "https://claude.com/blog/skills-over-mcp-tasks-and-more",
    "https://claude.com/blog/install-as-app",
@@ -2740,6 +2751,7 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/index/people-must-remain-in-control-of-the-future",
    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
    "https://openai.com/index/searching-for-distant-planets-with-astra",
    "https://openai.com/business/customer-stories/intentful-dots",
