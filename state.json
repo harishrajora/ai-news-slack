@@ -1,7 +1,7 @@
 {
  "last_post": {
   "Anthropic": 1796327727.051855,
-  "Claude Blog": 1796117494.459414,
+  "Claude Blog": 1796466707.568584,
   "Claude Code": 1796436098.052961,
   "Claude Platform": 1796098119.396658,
   "Cohere Blog": 1796412257.061551,
@@ -12,21 +12,11 @@
   "Hugging Face": 1796234890.865272,
   "Microsoft AI": 1796166137.426904,
   "Mistral AI": 1796379196.150695,
-  "OpenAI": 1796117494.459414,
+  "OpenAI": 1796466707.568584,
   "OpenAI Codex": 1796234890.865272,
   "Perplexity": 1796327727.051855
  },
  "recent": [
-  {
-   "title": "swarms flocks gangs how to build train and evaluate multiagent systems",
-   "ts": 1795851230.145813,
-   "url": "huggingface.co/blog/training-swarms"
-  },
-  {
-   "title": "gpt 62 astra solves a historical mystery",
-   "ts": 1795851230.145813,
-   "url": "generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
-  },
   {
    "title": "building on nemotron 35 parse open data finetuning and faster inference",
    "ts": 1795882945.409419,
@@ -196,6 +186,16 @@
    "title": "introducing gemini 4 live and gemini 4 live translate",
    "ts": 1796436098.052961,
    "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate"
+  },
+  {
+   "title": "the demand for frontier intelligence",
+   "ts": 1796466707.568584,
+   "url": "openai.com/index/the-demand-for-frontier-intelligence"
+  },
+  {
+   "title": "containing ai agents with honeytokens",
+   "ts": 1796466707.568584,
+   "url": "anthropic.com/research/honeytokens"
   }
  ],
  "seen": {
@@ -493,6 +493,7 @@
    "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
   ],
   "Claude Blog": [
+   "https://www.anthropic.com/research/honeytokens",
    "https://claude.com/blog/run-claude-on-premises-via-AWS-AI-factories",
    "https://claude.com/blog/new-ways-to-build-with-claude-on-aws",
    "https://claude.com/blog/claude-managed-agents-for-amazon-bedrock",
@@ -2611,6 +2612,7 @@
    "https://news.microsoft.com/source/?p=25414"
   ],
   "Mistral AI": [
+   "https://mistral.ai/news/glm-5-4/",
    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
    "https://mistral.ai/news/mistral-multimodal-embed/",
    "https://mistral.ai/news/build-with-studio/",
@@ -2709,7 +2711,9 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/index/the-demand-for-frontier-intelligence",
    "https://openai.com/index/expanding-our-salesforce-partnership",
+   "https://openai.com/index/joint-statement-post-quantum-cryptography",
    "https://openai.com/business/customer-stories/godaddy",
    "https://openai.com/business/customer-stories/momentic",
    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -4358,6 +4362,7 @@
   ],
   "Perplexity": [
    "59256124f3ad9d7d",
+   "cc4c7ff056f23907",
    "861c72ad2178afb4",
    "9b9ef3347c347aaa",
    "30dc8b0070b0a029",
