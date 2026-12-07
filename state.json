@@ -9,24 +9,14 @@
   "Google AI": 1796546645.728204,
   "Google DeepMind": 1796166137.426904,
   "Hacker News": 1796546645.728204,
-  "Hugging Face": 1796496907.87128,
+  "Hugging Face": 1796601954.68492,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1796518442.78809,
-  "OpenAI": 1796466707.568584,
+  "OpenAI": 1796601954.68492,
   "OpenAI Codex": 1796234890.865272,
   "Perplexity": 1796327727.051855
  },
  "recent": [
-  {
-   "title": "states sue spacex to stop grok from generating child sex images revenge porn",
-   "ts": 1795985444.827291,
-   "url": "oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
-  },
-  {
-   "title": "does task framing change how claude code works a preliminary study",
-   "ts": 1795985444.827291,
-   "url": "xinyadu.github.io/blog/claude-code-sabotage.html"
-  },
   {
    "title": "gguf llm models with hidden malware on hugging face reached 2400 victims",
    "ts": 1796006259.599363,
@@ -196,6 +186,16 @@
    "title": "v21336",
    "ts": 1796579237.30547,
    "url": "github.com/anthropics/claude-code/releases/tag/v2.1.336"
+  },
+  {
+   "title": "expanding ai access for californias public servants",
+   "ts": 1796601954.68492,
+   "url": "openai.com/index/expanding-ai-access-california-government"
+  },
+  {
+   "title": "ash a leading physical ai model built for the edge",
+   "ts": 1796601954.68492,
+   "url": "huggingface.co/blog/multiversecomputingcai/ash-a-compact-robot-model"
   }
  ],
  "seen": {
@@ -1107,8 +1107,8 @@
    "https://docs.cohere.com/changelog/larger-representation-models"
   ],
   "Cohere Blog": [
-   "https://cohere.com/blog/sovereign-ai-in-germany",
    "https://cohere.com/blog/the-cohere-effect",
+   "https://cohere.com/blog/sovereign-ai-in-germany",
    "https://cohere.com/blog/what-is-an-agent-harness",
    "https://cohere.com/blog/ai-readiness-assessment",
    "https://cohere.com/blog/crunchbase-in-north",
@@ -1560,6 +1560,7 @@
    "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
   ],
   "Google AI": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
    "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
@@ -1686,6 +1687,8 @@
    "50756365"
   ],
   "Hugging Face": [
+   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "https://huggingface.co/blog/qwen4",
    "https://huggingface.co/blog/allenai/molmo3",
    "https://huggingface.co/blog/qvac/visionpsy2-blog",
    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
@@ -2728,6 +2731,8 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/index/expanding-ai-access-california-government",
+   "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "https://openai.com/index/how-we-measure-alignment",
    "https://openai.com/business/customer-stories/intuit",
    "https://openai.com/business/customer-stories/pillsbury",
@@ -4256,23 +4261,31 @@
    "https://developers.openai.com/codex/changelog/#github-release-381669913",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-380862087",
+   "https://developers.openai.com/codex/changelog/#github-release-380164108",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-31-app",
+   "https://developers.openai.com/codex/changelog/#github-release-378941035",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-27-app",
+   "https://developers.openai.com/codex/changelog/#github-release-377521340",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-25-mobile",
    "https://developers.openai.com/codex/changelog/#github-release-377374683",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-25-browser",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-25-event-triggers",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-24",
+   "https://developers.openai.com/codex/changelog/#github-release-375371090",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-20-app",
+   "https://developers.openai.com/codex/changelog/#github-release-374028976",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-19-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-19-gitlab",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-17-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-372686337",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-17-admin-csv",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-17-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-13-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-11-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-10-daybreak",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-03-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-366471016",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-06-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-04-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-07-31",
