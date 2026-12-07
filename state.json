@@ -2,13 +2,13 @@
  "last_post": {
   "Anthropic": 1796518442.78809,
   "Claude Blog": 1796466707.568584,
-  "Claude Code": 1796579237.30547,
+  "Claude Code": 1796630163.609926,
   "Claude Platform": 1796098119.396658,
   "Cohere Blog": 1796579237.30547,
   "Gemini": 1796436098.052961,
   "Google AI": 1796546645.728204,
   "Google DeepMind": 1796166137.426904,
-  "Hacker News": 1796546645.728204,
+  "Hacker News": 1796630163.609926,
   "Hugging Face": 1796601954.68492,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1796518442.78809,
@@ -17,16 +17,6 @@
   "Perplexity": 1796327727.051855
  },
  "recent": [
-  {
-   "title": "gguf llm models with hidden malware on hugging face reached 2400 victims",
-   "ts": 1796006259.599363,
-   "url": "malspark.com/blog/malicious-gguf-models-hugging-face"
-  },
-  {
-   "title": "google account banned due to gemini usage",
-   "ts": 1796006259.599363,
-   "url": "twitter.com/complex_maths/status/2126864616538165581"
-  },
   {
    "title": "edge ai in wonderland",
    "ts": 1796044922.284121,
@@ -196,6 +186,16 @@
    "title": "ash a leading physical ai model built for the edge",
    "ts": 1796601954.68492,
    "url": "huggingface.co/blog/multiversecomputingcai/ash-a-compact-robot-model"
+  },
+  {
+   "title": "claude still falls for old jailbreak exploits",
+   "ts": 1796630163.609926,
+   "url": "spectrum.ieee.org/anthropic-ipo-security"
+  },
+  {
+   "title": "v21337",
+   "ts": 1796630163.609926,
+   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.337"
   }
  ],
  "seen": {
@@ -835,6 +835,7 @@
    "https://claude.com/blog/claude-2-amazon-bedrock"
   ],
   "Claude Code": [
+   "tag:github.com,2008:Repository/937253475/v2.1.337",
    "tag:github.com,2008:Repository/937253475/v2.1.336",
    "tag:github.com,2008:Repository/937253475/v2.1.335",
    "tag:github.com,2008:Repository/937253475/v2.1.334",
@@ -1684,7 +1685,7 @@
    "https://deepmind.google/blog/project-genie-experimenting-with-infinite-interactive-worlds/"
   ],
   "Hacker News": [
-   "50756365"
+   "50764475"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
