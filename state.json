@@ -1,14 +1,14 @@
 {
  "last_post": {
   "Anthropic": 1796954167.245355,
-  "Claude Blog": 1796890327.320632,
+  "Claude Blog": 1797173900.074049,
   "Claude Code": 1797125392.785931,
   "Claude Platform": 1796759046.724508,
   "Cohere": 1796679813.48928,
   "Cohere Blog": 1796715253.482756,
   "Gemini": 1796890327.320632,
   "Google AI": 1797067456.627339,
-  "Google DeepMind": 1796791302.139929,
+  "Google DeepMind": 1797173900.074049,
   "Hacker News": 1797011922.051154,
   "Hugging Face": 1797125392.785931,
   "Microsoft AI": 1796496907.87128,
@@ -18,16 +18,6 @@
   "Perplexity": 1796954167.245355
  },
  "recent": [
-  {
-   "title": "openai is struggling to raise capital air has come out of the bubble",
-   "ts": 1796546645.728204,
-   "url": "futurism.com/artificial-intelligence/openai-financial-trouble"
-  },
-  {
-   "title": "the latest ai news we announced in november 2026",
-   "ts": 1796546645.728204,
-   "url": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026"
-  },
   {
    "title": "sovereign ai in germany",
    "ts": 1796579237.30547,
@@ -157,6 +147,16 @@
    "title": "qvac transcribepsy2 more accurate multilingual speech recognition from phone to gpu",
    "ts": 1797125392.785931,
    "url": "huggingface.co/blog/qvac/transcribepsy2"
+  },
+  {
+   "title": "accurate robust transcription for realworld audio",
+   "ts": 1797173900.074049,
+   "url": "deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"
+  },
+  {
+   "title": "giving defenders the advantage in the ai transition",
+   "ts": 1797173900.074049,
+   "url": "claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
   }
  ],
  "seen": {
@@ -456,6 +456,7 @@
    "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
   ],
   "Claude Blog": [
+   "https://claude.com/blog/giving-defenders-the-advantage-in-the-ai-transition",
    "https://claude.com/blog/claude-duet-waitlist-lifted",
    "https://www.anthropic.com/research/multi-agent-governance",
    "https://claude.com/blog/microsoft-purview-sensitivity-labels",
@@ -1568,6 +1569,8 @@
    "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
   ],
   "Google DeepMind": [
+   "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
@@ -1664,8 +1667,7 @@
    "https://deepmind.google/blog/gemini-3-1-flash-lite-built-for-intelligence-at-scale/",
    "https://deepmind.google/blog/nano-banana-2-combining-pro-capabilities-with-lightning-fast-speed/",
    "https://deepmind.google/blog/gemini-3-1-pro-a-smarter-model-for-your-most-complex-tasks/",
-   "https://deepmind.google/blog/a-new-way-to-express-yourself-gemini-can-now-create-music/",
-   "https://deepmind.google/blog/accelerating-discovery-in-india-through-ai-powered-science-and-education/"
+   "https://deepmind.google/blog/a-new-way-to-express-yourself-gemini-can-now-create-music/"
   ],
   "Hacker News": [],
   "Hugging Face": [
@@ -2717,6 +2719,9 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/index/honoring-human-rights-defenders",
+   "https://openai.com/policies/au-privacy-information",
+   "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "https://openai.com/index/violence-interventions-in-chatgpt",
    "https://openai.com/index/mazda-openai-automotive-design-astra",
    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
