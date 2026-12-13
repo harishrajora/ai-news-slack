@@ -2,7 +2,7 @@
  "last_post": {
   "Anthropic": 1796954167.245355,
   "Claude Blog": 1796890327.320632,
-  "Claude Code": 1796842174.608776,
+  "Claude Code": 1797125392.785931,
   "Claude Platform": 1796759046.724508,
   "Cohere": 1796679813.48928,
   "Cohere Blog": 1796715253.482756,
@@ -10,7 +10,7 @@
   "Google AI": 1797067456.627339,
   "Google DeepMind": 1796791302.139929,
   "Hacker News": 1797011922.051154,
-  "Hugging Face": 1796842174.608776,
+  "Hugging Face": 1797125392.785931,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1796518442.78809,
   "OpenAI": 1797067456.627339,
@@ -18,36 +18,6 @@
   "Perplexity": 1796954167.245355
  },
  "recent": [
-  {
-   "title": "the demand for frontier intelligence",
-   "ts": 1796466707.568584,
-   "url": "openai.com/index/the-demand-for-frontier-intelligence"
-  },
-  {
-   "title": "containing ai agents with honeytokens",
-   "ts": 1796466707.568584,
-   "url": "anthropic.com/research/honeytokens"
-  },
-  {
-   "title": "a philosophers take on ai responsibility must rest in human hands",
-   "ts": 1796496907.87128,
-   "url": "news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands"
-  },
-  {
-   "title": "visionpsy2 pushing the sub1b frontier for ondevice vlms",
-   "ts": 1796496907.87128,
-   "url": "huggingface.co/blog/qvac/visionpsy2-blog"
-  },
-  {
-   "title": "joint statement from anthropic and openai on recent advances in cryptography",
-   "ts": 1796518442.78809,
-   "url": "anthropic.com/news/joint-statement-cryptography"
-  },
-  {
-   "title": "introducing mistral crash dynamics",
-   "ts": 1796518442.78809,
-   "url": "mistral.ai/news/mistral-crash-dynamics"
-  },
   {
    "title": "openai is struggling to raise capital air has come out of the bubble",
    "ts": 1796546645.728204,
@@ -177,6 +147,16 @@
    "title": "how mazda and openai are rethinking automotive design with astra",
    "ts": 1797067456.627339,
    "url": "openai.com/index/mazda-openai-automotive-design-astra"
+  },
+  {
+   "title": "v21345",
+   "ts": 1797125392.785931,
+   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.345"
+  },
+  {
+   "title": "qvac transcribepsy2 more accurate multilingual speech recognition from phone to gpu",
+   "ts": 1797125392.785931,
+   "url": "huggingface.co/blog/qvac/transcribepsy2"
   }
  ],
  "seen": {
@@ -476,6 +456,7 @@
    "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
   ],
   "Claude Blog": [
+   "https://claude.com/blog/claude-duet-waitlist-lifted",
    "https://www.anthropic.com/research/multi-agent-governance",
    "https://claude.com/blog/microsoft-purview-sensitivity-labels",
    "https://claude.com/blog/explore-artifacts",
@@ -827,6 +808,8 @@
    "https://claude.com/blog/claude-2-amazon-bedrock"
   ],
   "Claude Code": [
+   "tag:github.com,2008:Repository/937253475/v2.1.345",
+   "tag:github.com,2008:Repository/937253475/v2.1.341",
    "tag:github.com,2008:Repository/937253475/v2.1.340",
    "tag:github.com,2008:Repository/937253475/v2.1.339",
    "tag:github.com,2008:Repository/937253475/v2.1.337",
@@ -836,7 +819,9 @@
    "tag:github.com,2008:Repository/937253475/v2.1.333"
   ],
   "Claude Platform": [
+   "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects",
    "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags",
+   "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-message-batch-spans",
    "https://platform.claude.com/docs/en/release-notes/overview#custom-tool-permission-policies",
    "https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist",
    "https://platform.claude.com/docs/en/release-notes/overview#async-tools",
@@ -1547,6 +1532,8 @@
    "https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2"
   ],
   "Gemini": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
@@ -1563,6 +1550,7 @@
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/"
   ],
   "Google AI": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
    "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
@@ -1681,6 +1669,12 @@
   ],
   "Hacker News": [],
   "Hugging Face": [
+   "https://huggingface.co/blog/qvac/transcribepsy2",
+   "https://huggingface.co/blog/phonon-15-languages",
+   "https://huggingface.co/blog/color-speech",
+   "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
    "https://huggingface.co/blog/recall-eval",
    "https://huggingface.co/blog/ssh-post-quantum",
    "https://huggingface.co/blog/harness-adapters-for-all",
@@ -2723,6 +2717,7 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/index/violence-interventions-in-chatgpt",
    "https://openai.com/index/mazda-openai-automotive-design-astra",
    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
    "https://openai.com/index/vulnerability-response-with-ai",
@@ -4177,6 +4172,8 @@
    "https://openai.com/index/introducing-openai"
   ],
   "OpenAI Codex": [
+   "https://developers.openai.com/codex/changelog/#codex-2026-12-10-app",
+   "https://developers.openai.com/codex/changelog/#codex-2026-12-10-mobile",
    "https://developers.openai.com/codex/changelog/#github-release-474571381",
    "https://developers.openai.com/codex/changelog/#codex-2026-12-08-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-12-04-app",
@@ -4258,25 +4255,15 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-09-08-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-08-mobile",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-05",
-   "https://developers.openai.com/codex/changelog/#github-release-383061770",
-   "https://developers.openai.com/codex/changelog/#github-release-382954374",
-   "https://developers.openai.com/codex/changelog/#github-release-382394608",
-   "https://developers.openai.com/codex/changelog/#github-release-382330424",
-   "https://developers.openai.com/codex/changelog/#github-release-381669913",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-mobile",
-   "https://developers.openai.com/codex/changelog/#github-release-380862087",
-   "https://developers.openai.com/codex/changelog/#github-release-380164108",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-31-app",
-   "https://developers.openai.com/codex/changelog/#github-release-378941035",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-27-app",
-   "https://developers.openai.com/codex/changelog/#github-release-377521340",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-25-mobile",
    "https://developers.openai.com/codex/changelog/#github-release-377374683",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-25-browser",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-25-event-triggers",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-24",
-   "https://developers.openai.com/codex/changelog/#github-release-375371090",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-20-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-19-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-19-gitlab",
