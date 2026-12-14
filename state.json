@@ -6,10 +6,10 @@
   "Claude Platform": 1796759046.724508,
   "Cohere": 1796679813.48928,
   "Cohere Blog": 1796715253.482756,
-  "Gemini": 1796890327.320632,
+  "Gemini": 1797226529.034668,
   "Google AI": 1797067456.627339,
   "Google DeepMind": 1797173900.074049,
-  "Hacker News": 1797011922.051154,
+  "Hacker News": 1797226529.034668,
   "Hugging Face": 1797125392.785931,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1796518442.78809,
@@ -18,26 +18,6 @@
   "Perplexity": 1796954167.245355
  },
  "recent": [
-  {
-   "title": "sovereign ai in germany",
-   "ts": 1796579237.30547,
-   "url": "cohere.com/blog/sovereign-ai-in-germany"
-  },
-  {
-   "title": "v21336",
-   "ts": 1796579237.30547,
-   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.336"
-  },
-  {
-   "title": "expanding ai access for californias public servants",
-   "ts": 1796601954.68492,
-   "url": "openai.com/index/expanding-ai-access-california-government"
-  },
-  {
-   "title": "ash a leading physical ai model built for the edge",
-   "ts": 1796601954.68492,
-   "url": "huggingface.co/blog/multiversecomputingcai/ash-a-compact-robot-model"
-  },
   {
    "title": "claude still falls for old jailbreak exploits",
    "ts": 1796630163.609926,
@@ -157,6 +137,16 @@
    "title": "giving defenders the advantage in the ai transition",
    "ts": 1797173900.074049,
    "url": "claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+  },
+  {
+   "title": "14 of the top nano banana trends of 2026",
+   "ts": 1797226529.034668,
+   "url": "blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026"
+  },
+  {
+   "title": "dario amodei wants to destroy open llms through the trace act",
+   "ts": 1797226529.034668,
+   "url": "impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
   }
  ],
  "seen": {
@@ -1533,6 +1523,10 @@
    "https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2"
   ],
   "Gemini": [
+   "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+   "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
@@ -1551,6 +1545,10 @@
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/"
   ],
   "Google AI": [
+   "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -1669,8 +1667,14 @@
    "https://deepmind.google/blog/gemini-3-1-pro-a-smarter-model-for-your-most-complex-tasks/",
    "https://deepmind.google/blog/a-new-way-to-express-yourself-gemini-can-now-create-music/"
   ],
-  "Hacker News": [],
+  "Hacker News": [
+   "50852005"
+  ],
   "Hugging Face": [
+   "https://huggingface.co/blog/training-swarms-part-2",
+   "https://huggingface.co/blog/hf-s3ream",
+   "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "https://huggingface.co/blog/allenai/google-cloud-neurips",
    "https://huggingface.co/blog/qvac/transcribepsy2",
    "https://huggingface.co/blog/phonon-15-languages",
    "https://huggingface.co/blog/color-speech",
@@ -2719,6 +2723,8 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "https://openai.com/index/investing-in-san-francisco-housing",
    "https://openai.com/index/honoring-human-rights-defenders",
    "https://openai.com/policies/au-privacy-information",
    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -4177,6 +4183,11 @@
    "https://openai.com/index/introducing-openai"
   ],
   "OpenAI Codex": [
+   "https://developers.openai.com/codex/changelog/#github-release-479869332",
+   "https://developers.openai.com/codex/changelog/#github-release-478976751",
+   "https://developers.openai.com/codex/changelog/#github-release-477730322",
+   "https://developers.openai.com/codex/changelog/#github-release-477686533",
+   "https://developers.openai.com/codex/changelog/#github-release-477503919",
    "https://developers.openai.com/codex/changelog/#codex-2026-12-10-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-12-10-mobile",
    "https://developers.openai.com/codex/changelog/#github-release-474571381",
@@ -4380,6 +4391,8 @@
    "https://developers.openai.com/codex/changelog/#codex-2025-05-19"
   ],
   "Perplexity": [
+   "72540b8a2fcefb87",
+   "fc24c83bad29f70e",
    "3bc318e9abae03d7",
    "16819a1355247558",
    "df560149db0da769",
