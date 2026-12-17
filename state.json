@@ -1,7 +1,7 @@
 {
  "last_post": {
   "Anthropic": 1797447085.784657,
-  "Claude Blog": 1797173900.074049,
+  "Claude Blog": 1797468766.036106,
   "Claude Code": 1797353959.300085,
   "Claude Platform": 1797407916.634196,
   "Cohere": 1797447085.784657,
@@ -10,7 +10,7 @@
   "Google AI": 1797353959.300085,
   "Google DeepMind": 1797173900.074049,
   "Hacker News": 1797226529.034668,
-  "Hugging Face": 1797125392.785931,
+  "Hugging Face": 1797468766.036106,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1796518442.78809,
   "OpenAI": 1797290424.960462,
@@ -127,6 +127,16 @@
    "title": "policy principles for embedding independent evaluators in frontier ai companies",
    "ts": 1797447085.784657,
    "url": "anthropic.com/news/policy-principles-embedded-evaluators"
+  },
+  {
+   "title": "introducing diffusersjs local image video and music generation in your browser",
+   "ts": 1797468766.036106,
+   "url": "huggingface.co/blog/diffusersjs"
+  },
+  {
+   "title": "making claude science easier to use and share",
+   "ts": 1797468766.036106,
+   "url": "claude.com/resources/articles/claude-science-easier-to-use-and-share"
   }
  ],
  "seen": {
@@ -427,7 +437,12 @@
    "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
   ],
   "Claude Blog": [
+   "https://claude.com/blog/claude-science-easier-to-use-and-share",
    "https://claude.com/blog/salesforce-in-claude",
+   "https://claude.com/blog/make-widgets",
+   "https://claude.com/blog/introducing-reseller-program",
+   "https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build",
+   "https://claude.com/blog/auto-model-router",
    "https://claude.com/blog/giving-defenders-the-advantage-in-the-ai-transition",
    "https://claude.com/blog/claude-duet-waitlist-lifted",
    "https://www.anthropic.com/research/multi-agent-governance",
@@ -785,9 +800,7 @@
    "tag:github.com,2008:Repository/937253475/v2.1.345",
    "tag:github.com,2008:Repository/937253475/v2.1.341",
    "tag:github.com,2008:Repository/937253475/v2.1.340",
-   "tag:github.com,2008:Repository/937253475/v2.1.339",
-   "tag:github.com,2008:Repository/937253475/v2.1.337",
-   "tag:github.com,2008:Repository/937253475/v2.1.336"
+   "tag:github.com,2008:Repository/937253475/v2.1.339"
   ],
   "Claude Platform": [
    "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-limited-sandbox-api-calls",
@@ -810,6 +823,7 @@
    "https://platform.claude.com/docs/en/release-notes/overview#compliance-organization-activity-copies",
    "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-workload-authorization-grants",
    "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks",
+   "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-repositories-and-plugins",
    "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-remote-session-polling",
    "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider",
    "https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock",
@@ -1519,8 +1533,7 @@
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
    "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
   ],
   "Google AI": [
    "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
@@ -1641,6 +1654,7 @@
   ],
   "Hacker News": [],
   "Hugging Face": [
+   "https://huggingface.co/blog/diffusersjs",
    "https://huggingface.co/blog/training-swarms-part-2",
    "https://huggingface.co/blog/hf-s3ream",
    "https://huggingface.co/blog/allenai/google-cloud-neurips",
@@ -2690,6 +2704,8 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "https://openai.com/business/customer-stories/mixi-codex",
    "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "https://openai.com/index/introducing-gpt-6-3-astra",
    "https://openai.com/business/customer-stories/mozilla-firefox-security",
@@ -4153,6 +4169,7 @@
   ],
   "OpenAI Codex": [
    "https://developers.openai.com/codex/changelog/#codex-2026-12-14-chat-and-work",
+   "https://developers.openai.com/codex/changelog/#codex-2026-12-14-skydive",
    "https://developers.openai.com/codex/changelog/#github-release-479869332",
    "https://developers.openai.com/codex/changelog/#github-release-478976751",
    "https://developers.openai.com/codex/changelog/#github-release-477730322",
@@ -4232,6 +4249,7 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-09-18-mobile",
    "https://developers.openai.com/codex/changelog/#github-release-391752266",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-17-app",
+   "https://developers.openai.com/codex/changelog/#github-release-391114314",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-16-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-codex-spark-deprecation",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-gpt-55-retirement",
@@ -4360,6 +4378,7 @@
    "https://developers.openai.com/codex/changelog/#codex-2025-05-19"
   ],
   "Perplexity": [
+   "b07f0ef9e57cd341",
    "2d3a589bc8d1da66",
    "69d36cceb11321fd",
    "686333961ca205b3",
@@ -4368,10 +4387,7 @@
    "72540b8a2fcefb87",
    "fc24c83bad29f70e",
    "3bc318e9abae03d7",
-   "16819a1355247558",
-   "df560149db0da769",
-   "a9a7196f081d892b",
-   "3096faf97e214d1b"
+   "16819a1355247558"
   ]
  }
 }
