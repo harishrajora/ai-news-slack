@@ -6,10 +6,10 @@
   "Claude Platform": 1797407916.634196,
   "Cohere": 1797447085.784657,
   "Cohere Blog": 1797407916.634196,
-  "Gemini": 1797226529.034668,
+  "Gemini": 1797491165.464189,
   "Google AI": 1797353959.300085,
   "Google DeepMind": 1797173900.074049,
-  "Hacker News": 1797226529.034668,
+  "Hacker News": 1797491165.464189,
   "Hugging Face": 1797468766.036106,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1796518442.78809,
@@ -137,6 +137,16 @@
    "title": "making claude science easier to use and share",
    "ts": 1797468766.036106,
    "url": "claude.com/resources/articles/claude-science-easier-to-use-and-share"
+  },
+  {
+   "title": "meet the new gemini agent built to stay steps ahead",
+   "ts": 1797491165.464189,
+   "url": "blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent"
+  },
+  {
+   "title": "gemini agent",
+   "ts": 1797491165.464189,
+   "url": "gemini.google/overview/agent"
   }
  ],
  "seen": {
@@ -437,8 +447,8 @@
    "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
   ],
   "Claude Blog": [
-   "https://claude.com/blog/claude-science-easier-to-use-and-share",
    "https://claude.com/blog/salesforce-in-claude",
+   "https://claude.com/blog/claude-science-easier-to-use-and-share",
    "https://claude.com/blog/make-widgets",
    "https://claude.com/blog/introducing-reseller-program",
    "https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build",
@@ -1522,6 +1532,7 @@
    "https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2"
   ],
   "Gemini": [
+   "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
    "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
    "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
    "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
@@ -1652,7 +1663,9 @@
    "https://deepmind.google/blog/10-years-of-alphago/",
    "https://deepmind.google/blog/gemini-3-1-flash-lite-built-for-intelligence-at-scale/"
   ],
-  "Hacker News": [],
+  "Hacker News": [
+   "50893169"
+  ],
   "Hugging Face": [
    "https://huggingface.co/blog/diffusersjs",
    "https://huggingface.co/blog/training-swarms-part-2",
@@ -4249,7 +4262,6 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-09-18-mobile",
    "https://developers.openai.com/codex/changelog/#github-release-391752266",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-17-app",
-   "https://developers.openai.com/codex/changelog/#github-release-391114314",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-16-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-codex-spark-deprecation",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-gpt-55-retirement",
@@ -4378,6 +4390,7 @@
    "https://developers.openai.com/codex/changelog/#codex-2025-05-19"
   ],
   "Perplexity": [
+   "6d5d33057e463b0e",
    "b07f0ef9e57cd341",
    "2d3a589bc8d1da66",
    "69d36cceb11321fd",
