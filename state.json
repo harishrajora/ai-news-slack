@@ -9,25 +9,15 @@
   "Gemini": 1797647756.670977,
   "Google AI": 1797647756.670977,
   "Google DeepMind": 1797622818.947978,
-  "Hacker News": 1797605825.249622,
+  "Hacker News": 1797690843.215924,
   "Hugging Face": 1797669085.656783,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797534925.698082,
-  "OpenAI": 1797605825.249622,
+  "OpenAI": 1797690843.215924,
   "OpenAI Codex": 1797290424.960462,
   "Perplexity": 1797559608.17109
  },
  "recent": [
-  {
-   "title": "were codesigning an ai research assistant for policymakers",
-   "ts": 1797067456.627339,
-   "url": "blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research"
-  },
-  {
-   "title": "how mazda and openai are rethinking automotive design with astra",
-   "ts": 1797067456.627339,
-   "url": "openai.com/index/mazda-openai-automotive-design-astra"
-  },
   {
    "title": "v21345",
    "ts": 1797125392.785931,
@@ -217,6 +207,16 @@
    "title": "hugging face memo series",
    "ts": 1797669085.656783,
    "url": "huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+  },
+  {
+   "title": "perfectted is making ai everyones advantage",
+   "ts": 1797690843.215924,
+   "url": "openai.com/business/customer-stories/perfectted"
+  },
+  {
+   "title": "opensky  opensource alternative to openai skydive",
+   "ts": 1797690843.215924,
+   "url": "github.com/saadkamal/opensky"
   }
  ],
  "seen": {
@@ -891,6 +891,7 @@
    "tag:github.com,2008:Repository/937253475/v2.1.341"
   ],
   "Claude Platform": [
+   "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
    "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
    "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
    "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta",
@@ -1765,7 +1766,9 @@
    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/",
    "https://deepmind.google/blog/lyria-3-pro-create-longer-tracks-in-more/"
   ],
-  "Hacker News": [],
+  "Hacker News": [
+   "50920909"
+  ],
   "Hugging Face": [
    "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "https://huggingface.co/blog/tokenizers-v1-release",
@@ -1977,6 +1980,7 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/business/customer-stories/perfectted",
    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
    "https://openai.com/index/dynamic-weird-machine-programming",
@@ -3671,7 +3675,7 @@
    "https://developers.openai.com/codex/changelog/#codex-2025-05-19"
   ],
   "Perplexity": [
-   "e5a045aea1e58eaa",
+   "1fe907ddc7947fa7",
    "7b4f0b3593d8ba04",
    "55331f37cca5f776",
    "0df9cf560c51dbb0",
@@ -3680,6 +3684,7 @@
    "b07f0ef9e57cd341",
    "2d3a589bc8d1da66",
    "69d36cceb11321fd",
+   "e5a045aea1e58eaa",
    "686333961ca205b3",
    "adeabdc2870bccd8"
   ]
