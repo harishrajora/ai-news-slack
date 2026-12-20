@@ -10,10 +10,10 @@
   "Google AI": 1797786691.842154,
   "Google DeepMind": 1797622818.947978,
   "Hacker News": 1797768017.577589,
-  "Hugging Face": 1797727636.912575,
+  "Hugging Face": 1797799274.843919,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797534925.698082,
-  "OpenAI": 1797746797.636277,
+  "OpenAI": 1797799274.843919,
   "OpenAI Codex": 1797290424.960462,
   "Perplexity": 1797559608.17109
  },
@@ -257,6 +257,16 @@
    "title": "salesforces meir amiel on why safeguards belong in architecture",
    "ts": 1797786691.842154,
    "url": "claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
+  },
+  {
+   "title": "the finest qwen4 harness adapters a single lora adapter for efficient agentic coding at every reasoning level",
+   "ts": 1797799274.843919,
+   "url": "huggingface.co/blog/qwen4-harness-adapters"
+  },
+  {
+   "title": "how a small wealth firm puts chatgpt codex and dots to work",
+   "ts": 1797799274.843919,
+   "url": "openai.com/business/customer-stories/abundance-wealth-counselors"
   }
  ],
  "seen": {
@@ -561,8 +571,8 @@
    "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
   ],
   "Claude Blog": [
-   "https://claude.com/blog/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
    "https://claude.com/blog/seven-security-projects-defenders-start-now",
+   "https://claude.com/blog/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
    "https://claude.com/blog/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
    "https://claude.com/blog/talk-instead-of-type",
    "https://claude.com/blog/offer-zero-data-retention-with-enterprise-frontier-safeguards",
@@ -1828,6 +1838,8 @@
   ],
   "Hacker News": [],
   "Hugging Face": [
+   "https://huggingface.co/blog/qwen4-harness-adapters",
+   "https://huggingface.co/blog/allenai/molmo3-vllm",
    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "https://huggingface.co/blog/smolswarm",
@@ -2041,6 +2053,7 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "https://openai.com/index/global-post-election-report",
    "https://openai.com/business/customer-stories/perfectted",
    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -3609,9 +3622,17 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-09-08-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-08-mobile",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-05",
+   "https://developers.openai.com/codex/changelog/#github-release-383061770",
+   "https://developers.openai.com/codex/changelog/#github-release-382954374",
+   "https://developers.openai.com/codex/changelog/#github-release-382394608",
+   "https://developers.openai.com/codex/changelog/#github-release-382330424",
+   "https://developers.openai.com/codex/changelog/#github-release-381669913",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-380862087",
+   "https://developers.openai.com/codex/changelog/#github-release-380164108",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-31-app",
+   "https://developers.openai.com/codex/changelog/#github-release-378941035",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-27-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-25-mobile",
    "https://developers.openai.com/codex/changelog/#github-release-377374683",
