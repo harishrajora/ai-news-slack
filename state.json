@@ -1,13 +1,13 @@
 {
  "last_post": {
   "Anthropic": 1797705943.496626,
-  "Claude Blog": 1797727636.912575,
+  "Claude Blog": 1797786691.842154,
   "Claude Code": 1797768017.577589,
   "Claude Platform": 1797407916.634196,
   "Cohere": 1797447085.784657,
   "Cohere Blog": 1797717594.568327,
   "Gemini": 1797746797.636277,
-  "Google AI": 1797717594.568327,
+  "Google AI": 1797786691.842154,
   "Google DeepMind": 1797622818.947978,
   "Hacker News": 1797768017.577589,
   "Hugging Face": 1797727636.912575,
@@ -18,16 +18,6 @@
   "Perplexity": 1797559608.17109
  },
  "recent": [
-  {
-   "title": "accurate robust transcription for realworld audio",
-   "ts": 1797173900.074049,
-   "url": "deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"
-  },
-  {
-   "title": "giving defenders the advantage in the ai transition",
-   "ts": 1797173900.074049,
-   "url": "claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
-  },
   {
    "title": "14 of the top nano banana trends of 2026",
    "ts": 1797226529.034668,
@@ -257,6 +247,16 @@
    "title": "v21352",
    "ts": 1797768017.577589,
    "url": "github.com/anthropics/claude-code/releases/tag/v2.1.352"
+  },
+  {
+   "title": "googles 2026 year in review research breakthroughs for the agentic era",
+   "ts": 1797786691.842154,
+   "url": "blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
+  },
+  {
+   "title": "salesforces meir amiel on why safeguards belong in architecture",
+   "ts": 1797786691.842154,
+   "url": "claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
   }
  ],
  "seen": {
@@ -561,6 +561,7 @@
    "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
   ],
   "Claude Blog": [
+   "https://claude.com/blog/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
    "https://claude.com/blog/seven-security-projects-defenders-start-now",
    "https://claude.com/blog/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
    "https://claude.com/blog/talk-instead-of-type",
@@ -1702,7 +1703,9 @@
    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
   ],
   "Google AI": [
+   "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -1823,9 +1826,7 @@
    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/",
    "https://deepmind.google/blog/lyria-3-pro-create-longer-tracks-in-more/"
   ],
-  "Hacker News": [
-   "50937919"
-  ],
+  "Hacker News": [],
   "Hugging Face": [
    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -3608,17 +3609,9 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-09-08-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-08-mobile",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-05",
-   "https://developers.openai.com/codex/changelog/#github-release-383061770",
-   "https://developers.openai.com/codex/changelog/#github-release-382954374",
-   "https://developers.openai.com/codex/changelog/#github-release-382394608",
-   "https://developers.openai.com/codex/changelog/#github-release-382330424",
-   "https://developers.openai.com/codex/changelog/#github-release-381669913",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-mobile",
-   "https://developers.openai.com/codex/changelog/#github-release-380862087",
-   "https://developers.openai.com/codex/changelog/#github-release-380164108",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-31-app",
-   "https://developers.openai.com/codex/changelog/#github-release-378941035",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-27-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-25-mobile",
    "https://developers.openai.com/codex/changelog/#github-release-377374683",
