@@ -6,28 +6,18 @@
   "Claude Platform": 1797407916.634196,
   "Cohere": 1797447085.784657,
   "Cohere Blog": 1797717594.568327,
-  "Gemini": 1797647756.670977,
+  "Gemini": 1797746797.636277,
   "Google AI": 1797717594.568327,
   "Google DeepMind": 1797622818.947978,
   "Hacker News": 1797690843.215924,
   "Hugging Face": 1797727636.912575,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797534925.698082,
-  "OpenAI": 1797690843.215924,
+  "OpenAI": 1797746797.636277,
   "OpenAI Codex": 1797290424.960462,
   "Perplexity": 1797559608.17109
  },
  "recent": [
-  {
-   "title": "v21345",
-   "ts": 1797125392.785931,
-   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.345"
-  },
-  {
-   "title": "qvac transcribepsy2 more accurate multilingual speech recognition from phone to gpu",
-   "ts": 1797125392.785931,
-   "url": "huggingface.co/blog/qvac/transcribepsy2"
-  },
   {
    "title": "accurate robust transcription for realworld audio",
    "ts": 1797173900.074049,
@@ -247,6 +237,16 @@
    "title": "granite switch 412 augmenting frontier models with granite switch",
    "ts": 1797727636.912575,
    "url": "huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+  },
+  {
+   "title": "a new fund to help scientists validate aigenerated ideas",
+   "ts": 1797746797.636277,
+   "url": "blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund"
+  },
+  {
+   "title": "global postelection report",
+   "ts": 1797746797.636277,
+   "url": "openai.com/index/global-post-election-report"
   }
  ],
  "seen": {
@@ -1670,6 +1670,7 @@
    "https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2"
   ],
   "Gemini": [
+   "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -2026,6 +2027,7 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/index/global-post-election-report",
    "https://openai.com/business/customer-stories/perfectted",
    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
