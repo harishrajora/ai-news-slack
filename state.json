@@ -9,25 +9,15 @@
   "Gemini": 1797812461.347056,
   "Google AI": 1797786691.842154,
   "Google DeepMind": 1797622818.947978,
-  "Hacker News": 1797768017.577589,
+  "Hacker News": 1797833472.353295,
   "Hugging Face": 1797799274.843919,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797534925.698082,
-  "OpenAI": 1797799274.843919,
+  "OpenAI": 1797833472.353295,
   "OpenAI Codex": 1797290424.960462,
   "Perplexity": 1797559608.17109
  },
  "recent": [
-  {
-   "title": "14 of the top nano banana trends of 2026",
-   "ts": 1797226529.034668,
-   "url": "blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026"
-  },
-  {
-   "title": "dario amodei wants to destroy open llms through the trace act",
-   "ts": 1797226529.034668,
-   "url": "impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
-  },
   {
    "title": "chat and work are now in one place",
    "ts": 1797290424.960462,
@@ -277,6 +267,16 @@
    "title": "v21353",
    "ts": 1797812461.347056,
    "url": "github.com/anthropics/claude-code/releases/tag/v2.1.353"
+  },
+  {
+   "title": "mistral 5 architecture notes",
+   "ts": 1797833472.353295,
+   "url": "sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+  },
+  {
+   "title": "how we built intelligent ui in chatgpt",
+   "ts": 1797833472.353295,
+   "url": "openai.com/index/how-we-built-intelligent-ui"
   }
  ],
  "seen": {
@@ -1849,8 +1849,11 @@
    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/",
    "https://deepmind.google/blog/lyria-3-pro-create-longer-tracks-in-more/"
   ],
-  "Hacker News": [],
+  "Hacker News": [
+   "50952276"
+  ],
   "Hugging Face": [
+   "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
    "https://huggingface.co/blog/qwen4-harness-adapters",
    "https://huggingface.co/blog/allenai/molmo3-vllm",
    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
@@ -2066,6 +2069,7 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/index/how-we-built-intelligent-ui",
    "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "https://openai.com/business/customer-stories/qodo",
    "https://openai.com/index/market-beyond-your-means",
@@ -3627,7 +3631,9 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-gpt-6-sol-luna",
    "https://developers.openai.com/codex/changelog/#github-release-394061815",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-18-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-391752266",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-17-app",
+   "https://developers.openai.com/codex/changelog/#github-release-391114314",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-16-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-codex-spark-deprecation",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-gpt-55-retirement",
@@ -3636,9 +3642,17 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-09-08-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-08-mobile",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-05",
+   "https://developers.openai.com/codex/changelog/#github-release-383061770",
+   "https://developers.openai.com/codex/changelog/#github-release-382954374",
+   "https://developers.openai.com/codex/changelog/#github-release-382394608",
+   "https://developers.openai.com/codex/changelog/#github-release-382330424",
+   "https://developers.openai.com/codex/changelog/#github-release-381669913",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-380862087",
+   "https://developers.openai.com/codex/changelog/#github-release-380164108",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-31-app",
+   "https://developers.openai.com/codex/changelog/#github-release-378941035",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-27-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-25-mobile",
    "https://developers.openai.com/codex/changelog/#github-release-377374683",
