@@ -2,11 +2,11 @@
  "last_post": {
   "Anthropic": 1797705943.496626,
   "Claude Blog": 1797786691.842154,
-  "Claude Code": 1797768017.577589,
+  "Claude Code": 1797812461.347056,
   "Claude Platform": 1797407916.634196,
   "Cohere": 1797447085.784657,
   "Cohere Blog": 1797717594.568327,
-  "Gemini": 1797746797.636277,
+  "Gemini": 1797812461.347056,
   "Google AI": 1797786691.842154,
   "Google DeepMind": 1797622818.947978,
   "Hacker News": 1797768017.577589,
@@ -267,6 +267,16 @@
    "title": "how a small wealth firm puts chatgpt codex and dots to work",
    "ts": 1797799274.843919,
    "url": "openai.com/business/customer-stories/abundance-wealth-counselors"
+  },
+  {
+   "title": "introducing gemini helium",
+   "ts": 1797812461.347056,
+   "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+  },
+  {
+   "title": "v21353",
+   "ts": 1797812461.347056,
+   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.353"
   }
  ],
  "seen": {
@@ -573,6 +583,7 @@
   "Claude Blog": [
    "https://claude.com/blog/seven-security-projects-defenders-start-now",
    "https://claude.com/blog/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+   "https://claude.com/blog/morgan-stanley-works-with-claude",
    "https://claude.com/blog/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
    "https://claude.com/blog/talk-instead-of-type",
    "https://claude.com/blog/offer-zero-data-retention-with-enterprise-frontier-safeguards",
@@ -940,6 +951,7 @@
    "https://claude.com/blog/claude-2-amazon-bedrock"
   ],
   "Claude Code": [
+   "tag:github.com,2008:Repository/937253475/v2.1.353",
    "tag:github.com,2008:Repository/937253475/v2.1.352",
    "tag:github.com,2008:Repository/937253475/v2.1.351",
    "tag:github.com,2008:Repository/937253475/v2.1.350",
@@ -1692,6 +1704,7 @@
    "https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2"
   ],
   "Gemini": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
@@ -2054,6 +2067,9 @@
   ],
   "OpenAI": [
    "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "https://openai.com/business/customer-stories/qodo",
+   "https://openai.com/index/market-beyond-your-means",
+   "https://openai.com/index/faster-inference-with-etched",
    "https://openai.com/index/global-post-election-report",
    "https://openai.com/business/customer-stories/perfectted",
    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -3611,9 +3627,7 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-gpt-6-sol-luna",
    "https://developers.openai.com/codex/changelog/#github-release-394061815",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-18-mobile",
-   "https://developers.openai.com/codex/changelog/#github-release-391752266",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-17-app",
-   "https://developers.openai.com/codex/changelog/#github-release-391114314",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-16-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-codex-spark-deprecation",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-gpt-55-retirement",
@@ -3622,17 +3636,9 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-09-08-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-08-mobile",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-05",
-   "https://developers.openai.com/codex/changelog/#github-release-383061770",
-   "https://developers.openai.com/codex/changelog/#github-release-382954374",
-   "https://developers.openai.com/codex/changelog/#github-release-382394608",
-   "https://developers.openai.com/codex/changelog/#github-release-382330424",
-   "https://developers.openai.com/codex/changelog/#github-release-381669913",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-02-mobile",
-   "https://developers.openai.com/codex/changelog/#github-release-380862087",
-   "https://developers.openai.com/codex/changelog/#github-release-380164108",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-31-app",
-   "https://developers.openai.com/codex/changelog/#github-release-378941035",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-27-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-08-25-mobile",
    "https://developers.openai.com/codex/changelog/#github-release-377374683",
