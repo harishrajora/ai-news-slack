@@ -2,7 +2,7 @@
  "last_post": {
   "Anthropic": 1797893891.315997,
   "Claude Blog": 1797893891.315997,
-  "Claude Code": 1797812461.347056,
+  "Claude Code": 1797938516.515323,
   "Claude Platform": 1797407916.634196,
   "Cohere": 1797447085.784657,
   "Cohere Blog": 1797717594.568327,
@@ -13,7 +13,7 @@
   "Hugging Face": 1797911389.397828,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797534925.698082,
-  "OpenAI": 1797869060.267129,
+  "OpenAI": 1797938516.515323,
   "OpenAI Codex": 1797290424.960462,
   "Perplexity": 1797559608.17109
  },
@@ -297,6 +297,16 @@
    "title": "from prompt to action agentic control of microduck in isaac sim and jetson orin nano",
    "ts": 1797911389.397828,
    "url": "huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+  },
+  {
+   "title": "v21354",
+   "ts": 1797938516.515323,
+   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.354"
+  },
+  {
+   "title": "hebbia gets the right answer in 40 fewer steps with gpt63",
+   "ts": 1797938516.515323,
+   "url": "openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
   }
  ],
  "seen": {
@@ -973,6 +983,7 @@
    "https://claude.com/blog/claude-2-amazon-bedrock"
   ],
   "Claude Code": [
+   "tag:github.com,2008:Repository/937253475/v2.1.354",
    "tag:github.com,2008:Repository/937253475/v2.1.353",
    "tag:github.com,2008:Repository/937253475/v2.1.352",
    "tag:github.com,2008:Repository/937253475/v2.1.351",
@@ -980,12 +991,12 @@
    "tag:github.com,2008:Repository/937253475/v2.1.349",
    "tag:github.com,2008:Repository/937253475/v2.1.348",
    "tag:github.com,2008:Repository/937253475/v2.1.347",
-   "tag:github.com,2008:Repository/937253475/v2.1.346",
-   "tag:github.com,2008:Repository/937253475/v2.1.345"
+   "tag:github.com,2008:Repository/937253475/v2.1.346"
   ],
   "Claude Platform": [
-   "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6",
+   "https://platform.claude.com/docs/en/release-notes/overview#structured-outputs-later-models",
    "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6",
+   "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6",
    "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
    "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
    "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan",
@@ -1727,6 +1738,7 @@
    "https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2"
   ],
   "Gemini": [
+   "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -2088,6 +2100,7 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "https://openai.com/index/next-generation-game-development",
    "https://openai.com/index/human-oversight-of-ai-research",
    "https://openai.com/index/how-we-built-intelligent-ui",
@@ -3797,7 +3810,7 @@
    "3da6a24425f5c566",
    "6d5d33057e463b0e",
    "b07f0ef9e57cd341",
-   "2d3a589bc8d1da66",
+   "c6235ed88c9a7c24",
    "69d36cceb11321fd",
    "e5a045aea1e58eaa"
   ]
