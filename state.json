@@ -2,7 +2,7 @@
  "last_post": {
   "Anthropic": 1798023072.352301,
   "Claude Blog": 1798048290.857042,
-  "Claude Code": 1798109515.927818,
+  "Claude Code": 1798152305.870571,
   "Claude Platform": 1798023072.352301,
   "Cohere": 1797447085.784657,
   "Cohere Blog": 1798081754.81544,
@@ -13,21 +13,11 @@
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
-  "OpenAI": 1798133922.743005,
+  "OpenAI": 1798152305.870571,
   "OpenAI Codex": 1797996985.086895,
   "Perplexity": 1797559608.17109
  },
  "recent": [
-  {
-   "title": "mistral 5 nano and flash",
-   "ts": 1797534925.698082,
-   "url": "mistral.ai/news/mistral-5"
-  },
-  {
-   "title": "v21348",
-   "ts": 1797534925.698082,
-   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.348"
-  },
   {
    "title": "how scientists really use ai according to new data",
    "ts": 1797548447.117691,
@@ -337,6 +327,16 @@
    "title": "opening an openai office in canada",
    "ts": 1798133922.743005,
    "url": "openai.com/index/opening-an-openai-office-in-canada"
+  },
+  {
+   "title": "v21357",
+   "ts": 1798152305.870571,
+   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.357"
+  },
+  {
+   "title": "an update on openais approach to safety cases",
+   "ts": 1798152305.870571,
+   "url": "openai.com/index/openai-safety-cases-update"
   }
  ],
  "seen": {
@@ -1017,6 +1017,7 @@
    "https://claude.com/blog/claude-2-amazon-bedrock"
   ],
   "Claude Code": [
+   "tag:github.com,2008:Repository/937253475/v2.1.357",
    "tag:github.com,2008:Repository/937253475/v2.1.356",
    "tag:github.com,2008:Repository/937253475/v2.1.355",
    "tag:github.com,2008:Repository/937253475/v2.1.354",
@@ -1027,8 +1028,9 @@
    "tag:github.com,2008:Repository/937253475/v2.1.349"
   ],
   "Claude Platform": [
-   "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains",
+   "https://platform.claude.com/docs/en/release-notes/overview#resumption",
    "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product",
+   "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains",
    "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6",
    "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6",
    "https://platform.claude.com/docs/en/release-notes/overview#structured-outputs-later-models",
@@ -1924,9 +1926,7 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/",
    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/"
   ],
-  "Hacker News": [
-   "50994725"
-  ],
+  "Hacker News": [],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -2145,6 +2145,7 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/index/openai-safety-cases-update",
    "https://openai.com/index/opening-an-openai-office-in-canada",
    "https://openai.com/index/voyager",
    "https://openai.com/index/gpt-ada-physics",
@@ -3712,11 +3713,14 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-09-25-app",
    "https://developers.openai.com/codex/changelog/#github-release-396234532",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-23-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-394258789",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-gpt-6-sol-luna",
    "https://developers.openai.com/codex/changelog/#github-release-394061815",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-18-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-391752266",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-17-app",
+   "https://developers.openai.com/codex/changelog/#github-release-391114314",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-16-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-codex-spark-deprecation",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-gpt-55-retirement",
@@ -3845,6 +3849,7 @@
    "https://developers.openai.com/codex/changelog/#codex-2025-05-19"
   ],
   "Perplexity": [
+   "0aa91590850f202e",
    "6751069eab2758e3",
    "366c8c020ebd4f4c",
    "f31fc46e9d724e8c",
