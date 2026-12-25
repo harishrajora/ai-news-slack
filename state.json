@@ -2,7 +2,7 @@
  "last_post": {
   "Anthropic": 1798023072.352301,
   "Claude Blog": 1798048290.857042,
-  "Claude Code": 1798152305.870571,
+  "Claude Code": 1798193712.077127,
   "Claude Platform": 1798023072.352301,
   "Cohere": 1797447085.784657,
   "Cohere Blog": 1798081754.81544,
@@ -13,21 +13,11 @@
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
-  "OpenAI": 1798152305.870571,
+  "OpenAI": 1798193712.077127,
   "OpenAI Codex": 1797996985.086895,
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "rethinking claude code best practices",
-   "ts": 1797581174.587953,
-   "url": "claude.dev/blog/rethinking-claude-code-best-practices"
-  },
-  {
-   "title": "building robust and domainadapted tabular foundation models",
-   "ts": 1797581174.587953,
-   "url": "huggingface.co/blog/ibm-research/rad-tfm"
-  },
   {
    "title": "gemini decision 2",
    "ts": 1797605825.249622,
@@ -327,6 +317,16 @@
    "title": "claude wont finish an xss audit on my own website without defense access",
    "ts": 1798167544.064122,
    "url": "comentr.com/aiml/01mae52zvhw781p059b8jc3b27"
+  },
+  {
+   "title": "the new chatgpt for financial services gets smarter with gpt63 astra",
+   "ts": 1798193712.077127,
+   "url": "openai.com/index/chatgpt-financial-services-updates"
+  },
+  {
+   "title": "v21358",
+   "ts": 1798193712.077127,
+   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.358"
   }
  ],
  "seen": {
@@ -1007,6 +1007,7 @@
    "https://claude.com/blog/claude-2-amazon-bedrock"
   ],
   "Claude Code": [
+   "tag:github.com,2008:Repository/937253475/v2.1.358",
    "tag:github.com,2008:Repository/937253475/v2.1.357",
    "tag:github.com,2008:Repository/937253475/v2.1.356",
    "tag:github.com,2008:Repository/937253475/v2.1.355",
@@ -1916,9 +1917,7 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/",
    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/"
   ],
-  "Hacker News": [
-   "51002442"
-  ],
+  "Hacker News": [],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -2137,6 +2136,7 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/index/chatgpt-financial-services-updates",
    "https://openai.com/index/openai-safety-cases-update",
    "https://openai.com/index/opening-an-openai-office-in-canada",
    "https://openai.com/index/voyager",
