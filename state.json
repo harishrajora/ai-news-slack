@@ -9,25 +9,15 @@
   "Gemini": 1797982206.846994,
   "Google AI": 1797911389.397828,
   "Google DeepMind": 1797982206.846994,
-  "Hacker News": 1798219329.634363,
+  "Hacker News": 1798236556.69823,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
-  "OpenAI": 1798219329.634363,
+  "OpenAI": 1798236556.69823,
   "OpenAI Codex": 1797996985.086895,
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "advancing frontier cyber defense with gemini titanium",
-   "ts": 1797622818.947978,
-   "url": "deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
-  },
-  {
-   "title": "v21349",
-   "ts": 1797622818.947978,
-   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.349"
-  },
   {
    "title": "improving ai productivity how exceptions reveal opportunities to save more time",
    "ts": 1797636841.820401,
@@ -327,6 +317,16 @@
    "title": "animating worlds",
    "ts": 1798219329.634363,
    "url": "openai.com/index/animating-worlds"
+  },
+  {
+   "title": "a sonnet for another machine",
+   "ts": 1798236556.69823,
+   "url": "openai.com/index/surprising-agent-behavior-in-eim1"
+  },
+  {
+   "title": "claude 56 kills guaranteed json outputs and bills you when it fails",
+   "ts": 1798236556.69823,
+   "url": "notebookcheck.net/anthropic-announces-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-it-fails.1485918.0.html"
   }
  ],
  "seen": {
@@ -1918,7 +1918,9 @@
    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/"
   ],
   "Hacker News": [
-   "51010557"
+   "51022703",
+   "51019938",
+   "51016411"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -2138,6 +2140,7 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/index/surprising-agent-behavior-in-eim1",
    "https://openai.com/index/animating-worlds",
    "https://openai.com/index/chatgpt-financial-services-updates",
    "https://openai.com/index/openai-safety-cases-update",
@@ -3706,16 +3709,12 @@
    "https://developers.openai.com/codex/changelog/#github-release-397962047",
    "https://developers.openai.com/codex/changelog/#github-release-397006677",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-25-app",
-   "https://developers.openai.com/codex/changelog/#github-release-396234532",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-23-mobile",
-   "https://developers.openai.com/codex/changelog/#github-release-394258789",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-gpt-6-sol-luna",
    "https://developers.openai.com/codex/changelog/#github-release-394061815",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-18-mobile",
-   "https://developers.openai.com/codex/changelog/#github-release-391752266",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-17-app",
-   "https://developers.openai.com/codex/changelog/#github-release-391114314",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-16-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-codex-spark-deprecation",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-gpt-55-retirement",
