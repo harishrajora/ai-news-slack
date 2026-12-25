@@ -9,25 +9,15 @@
   "Gemini": 1797982206.846994,
   "Google AI": 1797911389.397828,
   "Google DeepMind": 1797982206.846994,
-  "Hacker News": 1798167544.064122,
+  "Hacker News": 1798219329.634363,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
-  "OpenAI": 1798193712.077127,
+  "OpenAI": 1798219329.634363,
   "OpenAI Codex": 1797996985.086895,
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "gemini decision 2",
-   "ts": 1797605825.249622,
-   "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
-  },
-  {
-   "title": "the judgement bubble",
-   "ts": 1797605825.249622,
-   "url": "openai.com/index/the-judgement-bubble"
-  },
   {
    "title": "advancing frontier cyber defense with gemini titanium",
    "ts": 1797622818.947978,
@@ -327,6 +317,16 @@
    "title": "v21358",
    "ts": 1798193712.077127,
    "url": "github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "title": "anthropic is speedrunning the trust problem",
+   "ts": 1798219329.634363,
+   "url": "news.ycombinator.com/item"
+  },
+  {
+   "title": "animating worlds",
+   "ts": 1798219329.634363,
+   "url": "openai.com/index/animating-worlds"
   }
  ],
  "seen": {
@@ -1917,7 +1917,9 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/",
    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/"
   ],
-  "Hacker News": [],
+  "Hacker News": [
+   "51010557"
+  ],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -2136,6 +2138,7 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
+   "https://openai.com/index/animating-worlds",
    "https://openai.com/index/chatgpt-financial-services-updates",
    "https://openai.com/index/openai-safety-cases-update",
    "https://openai.com/index/opening-an-openai-office-in-canada",
