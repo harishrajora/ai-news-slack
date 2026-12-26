@@ -19,16 +19,6 @@
  },
  "recent": [
   {
-   "title": "v21350",
-   "ts": 1797705943.496626,
-   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.350"
-  },
-  {
-   "title": "expanding our safeguards on ai research",
-   "ts": 1797705943.496626,
-   "url": "anthropic.com/news/expanding-safeguards-ai-research"
-  },
-  {
    "title": "video interview why amd partners with cohere",
    "ts": 1797717594.568327,
    "url": "cohere.com/blog/video-interview-amd-cohere"
@@ -1907,8 +1897,7 @@
    "51050528",
    "51042083",
    "51036911",
-   "51036170",
-   "51027707"
+   "51036170"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -3695,11 +3684,8 @@
    "https://developers.openai.com/codex/changelog/#github-release-399499631",
    "https://developers.openai.com/codex/changelog/#github-release-398926954",
    "https://developers.openai.com/codex/changelog/#github-release-397962047",
-   "https://developers.openai.com/codex/changelog/#github-release-397006677",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-25-app",
-   "https://developers.openai.com/codex/changelog/#github-release-396234532",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-23-mobile",
-   "https://developers.openai.com/codex/changelog/#github-release-394258789",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-gpt-6-sol-luna",
    "https://developers.openai.com/codex/changelog/#github-release-394061815",
