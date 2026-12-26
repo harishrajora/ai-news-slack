@@ -9,7 +9,7 @@
   "Gemini": 1797982206.846994,
   "Google AI": 1797911389.397828,
   "Google DeepMind": 1797982206.846994,
-  "Hacker News": 1798252538.576393,
+  "Hacker News": 1798275623.230699,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,26 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1",
-   "ts": 1797647756.670977,
-   "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
-  },
-  {
-   "title": "what artists taught us about creative tools in 2026",
-   "ts": 1797647756.670977,
-   "url": "blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026"
-  },
-  {
-   "title": "the path to an ainative sdlc where and how to start",
-   "ts": 1797669085.656783,
-   "url": "claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
-  },
-  {
-   "title": "hugging face memo series",
-   "ts": 1797669085.656783,
-   "url": "huggingface.co/blog/huggingface/hugging-face-memo-series-security"
-  },
   {
    "title": "perfectted is making ai everyones advantage",
    "ts": 1797690843.215924,
@@ -327,6 +307,16 @@
    "title": "jensen huang says nvidia will now be a frontier ai model company",
    "ts": 1798252538.576393,
    "url": "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+  },
+  {
+   "title": "openai has banned composing music in codex",
+   "ts": 1798275623.230699,
+   "url": "reddit.com/r/codex/s/tgrc4tzo4a"
+  },
+  {
+   "title": "openai codex now refuses to compose original music via midi notation and code",
+   "ts": 1798275623.230699,
+   "url": "github.com/openai/codex/issues/70477"
   }
  ],
  "seen": {
@@ -1918,11 +1908,12 @@
    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/"
   ],
   "Hacker News": [
+   "51042083",
+   "51036911",
    "51036170",
    "51027707",
    "51022963",
-   "51022703",
-   "51019938"
+   "51022703"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
