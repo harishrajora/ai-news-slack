@@ -9,7 +9,7 @@
   "Gemini": 1797982206.846994,
   "Google AI": 1797911389.397828,
   "Google DeepMind": 1797982206.846994,
-  "Hacker News": 1798236556.69823,
+  "Hacker News": 1798252538.576393,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "improving ai productivity how exceptions reveal opportunities to save more time",
-   "ts": 1797636841.820401,
-   "url": "cohere.com/blog/ai-workflow-exceptions"
-  },
-  {
-   "title": "introducing claude conjectures",
-   "ts": 1797636841.820401,
-   "url": "anthropic.com/conjectures"
-  },
   {
    "title": "pushing the frontier of natural conversations with gemini live 1 and gemini live duplex 1",
    "ts": 1797647756.670977,
@@ -327,6 +317,16 @@
    "title": "claude 56 kills guaranteed json outputs and bills you when it fails",
    "ts": 1798236556.69823,
    "url": "notebookcheck.net/anthropic-announces-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-it-fails.1485918.0.html"
+  },
+  {
+   "title": "show hn inferrax  rust and metal 41 llm engine running 95b moe in 23 gib",
+   "ts": 1798252538.576393,
+   "url": "github.com/erfanzar/inferrex"
+  },
+  {
+   "title": "jensen huang says nvidia will now be a frontier ai model company",
+   "ts": 1798252538.576393,
+   "url": "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
   }
  ],
  "seen": {
@@ -1918,9 +1918,11 @@
    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/"
   ],
   "Hacker News": [
+   "51036170",
+   "51027707",
+   "51022963",
    "51022703",
-   "51019938",
-   "51016411"
+   "51019938"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -2140,8 +2142,8 @@
    "https://mistral.ai/news/about-mistral-ai/"
   ],
   "OpenAI": [
-   "https://openai.com/index/surprising-agent-behavior-in-eim1",
    "https://openai.com/index/animating-worlds",
+   "https://openai.com/index/surprising-agent-behavior-in-eim1",
    "https://openai.com/index/chatgpt-financial-services-updates",
    "https://openai.com/index/openai-safety-cases-update",
    "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -3709,7 +3711,9 @@
    "https://developers.openai.com/codex/changelog/#github-release-397962047",
    "https://developers.openai.com/codex/changelog/#github-release-397006677",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-25-app",
+   "https://developers.openai.com/codex/changelog/#github-release-396234532",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-23-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-394258789",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-gpt-6-sol-luna",
    "https://developers.openai.com/codex/changelog/#github-release-394061815",
@@ -3843,6 +3847,7 @@
    "https://developers.openai.com/codex/changelog/#codex-2025-05-19"
   ],
   "Perplexity": [
+   "4c3c011a40f80b21",
    "b6c81de0753bbb44",
    "0aa91590850f202e",
    "6751069eab2758e3",
@@ -3856,8 +3861,7 @@
    "f6e689461c42fbd4",
    "7c36d3044eba3912",
    "b1f9acdaaa4c4464",
-   "c173b270d668fc9d",
-   "1fe907ddc7947fa7"
+   "c173b270d668fc9d"
   ]
  }
 }
