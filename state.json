@@ -9,7 +9,7 @@
   "Gemini": 1797982206.846994,
   "Google AI": 1797911389.397828,
   "Google DeepMind": 1797982206.846994,
-  "Hacker News": 1798275623.230699,
+  "Hacker News": 1798299530.211892,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "perfectted is making ai everyones advantage",
-   "ts": 1797690843.215924,
-   "url": "openai.com/business/customer-stories/perfectted"
-  },
-  {
-   "title": "opensky  opensource alternative to openai skydive",
-   "ts": 1797690843.215924,
-   "url": "github.com/saadkamal/opensky"
-  },
   {
    "title": "v21350",
    "ts": 1797705943.496626,
@@ -317,6 +307,11 @@
    "title": "openai codex now refuses to compose original music via midi notation and code",
    "ts": 1798275623.230699,
    "url": "github.com/openai/codex/issues/70477"
+  },
+  {
+   "title": "anthropic employee confirms opus 56s paranoia about rules and guardrails",
+   "ts": 1798299530.211892,
+   "url": "twitter.com/_sholtodouglas/status/2136543791209455758"
   }
  ],
  "seen": {
@@ -1908,12 +1903,12 @@
    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/"
   ],
   "Hacker News": [
+   "51053188",
+   "51050528",
    "51042083",
    "51036911",
    "51036170",
-   "51027707",
-   "51022963",
-   "51022703"
+   "51027707"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
