@@ -19,26 +19,6 @@
  },
  "recent": [
   {
-   "title": "googles 2026 year in review research breakthroughs for the agentic era",
-   "ts": 1797786691.842154,
-   "url": "blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
-  },
-  {
-   "title": "salesforces meir amiel on why safeguards belong in architecture",
-   "ts": 1797786691.842154,
-   "url": "claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
-  },
-  {
-   "title": "the finest qwen4 harness adapters a single lora adapter for efficient agentic coding at every reasoning level",
-   "ts": 1797799274.843919,
-   "url": "huggingface.co/blog/qwen4-harness-adapters"
-  },
-  {
-   "title": "how a small wealth firm puts chatgpt codex and dots to work",
-   "ts": 1797799274.843919,
-   "url": "openai.com/business/customer-stories/abundance-wealth-counselors"
-  },
-  {
    "title": "introducing gemini helium",
    "ts": 1797812461.347056,
    "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
@@ -1859,8 +1839,7 @@
   ],
   "Hacker News": [
    "51053188",
-   "51050528",
-   "51042083"
+   "51050528"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -3785,6 +3764,7 @@
    "https://developers.openai.com/codex/changelog/#codex-2025-05-19"
   ],
   "Perplexity": [
+   "ad4073552e714881",
    "4c3c011a40f80b21",
    "b6c81de0753bbb44",
    "0aa91590850f202e",
@@ -3798,8 +3778,7 @@
    "584de0bb43b33e01",
    "f6e689461c42fbd4",
    "7c36d3044eba3912",
-   "b1f9acdaaa4c4464",
-   "c173b270d668fc9d"
+   "b1f9acdaaa4c4464"
   ]
  }
 }
