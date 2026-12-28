@@ -9,7 +9,7 @@
   "Gemini": 1797982206.846994,
   "Google AI": 1797911389.397828,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798299530.211892,
+  "Hacker News": 1798421765.483485,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "introducing gemini helium",
-   "ts": 1797812461.347056,
-   "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
-  },
-  {
-   "title": "v21353",
-   "ts": 1797812461.347056,
-   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.353"
-  },
   {
    "title": "mistral 5 architecture notes",
    "ts": 1797833472.353295,
@@ -247,6 +237,11 @@
    "title": "dedicated cryptanalysis safeguards for gemini",
    "ts": 1798390478.342936,
    "url": "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+  },
+  {
+   "title": "nvidias ai chips use 69 of world euv capacity up from 1 in 2023",
+   "ts": 1798421765.483485,
+   "url": "epoch.ai/data-insights/nvidia-euv-capacity-share"
   }
  ],
  "seen": {
@@ -1838,6 +1833,7 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51073598",
    "51053188",
    "51050528"
   ],
