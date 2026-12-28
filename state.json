@@ -9,7 +9,7 @@
   "Gemini": 1797982206.846994,
   "Google AI": 1797911389.397828,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798421765.483485,
+  "Hacker News": 1798447821.065402,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "mistral 5 architecture notes",
-   "ts": 1797833472.353295,
-   "url": "sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
-  },
-  {
-   "title": "how we built intelligent ui in chatgpt",
-   "ts": 1797833472.353295,
-   "url": "openai.com/index/how-we-built-intelligent-ui"
-  },
   {
    "title": "the next generation of game development",
    "ts": 1797869060.267129,
@@ -242,6 +232,16 @@
    "title": "nvidias ai chips use 69 of world euv capacity up from 1 in 2023",
    "ts": 1798421765.483485,
    "url": "epoch.ai/data-insights/nvidia-euv-capacity-share"
+  },
+  {
+   "title": "anthropic engineer claude should be allowed to kill in some circumstances",
+   "ts": 1798447821.065402,
+   "url": "twitter.com/nicodalporto/status/2137242152950452287"
+  },
+  {
+   "title": "anthropic engineer confirms putting a trojan in claude desktop",
+   "ts": 1798447821.065402,
+   "url": "twitter.com/addyosmani/status/2137276318526148657"
   }
  ],
  "seen": {
@@ -1833,6 +1833,8 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51080837",
+   "51079241",
    "51073598",
    "51053188",
    "51050528"
@@ -3760,6 +3762,7 @@
    "https://developers.openai.com/codex/changelog/#codex-2025-05-19"
   ],
   "Perplexity": [
+   "46ce76395fa39368",
    "ad4073552e714881",
    "4c3c011a40f80b21",
    "b6c81de0753bbb44",
@@ -3773,8 +3776,7 @@
    "ff9ed153b1d34949",
    "584de0bb43b33e01",
    "f6e689461c42fbd4",
-   "7c36d3044eba3912",
-   "b1f9acdaaa4c4464"
+   "7c36d3044eba3912"
   ]
  }
 }
