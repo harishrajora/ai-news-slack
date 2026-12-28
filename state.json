@@ -7,9 +7,9 @@
   "Cohere": 1797447085.784657,
   "Cohere Blog": 1798081754.81544,
   "Gemini": 1797982206.846994,
-  "Google AI": 1797911389.397828,
+  "Google AI": 1798487832.088954,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798447821.065402,
+  "Hacker News": 1798487832.088954,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "the next generation of game development",
-   "ts": 1797869060.267129,
-   "url": "openai.com/index/next-generation-game-development"
-  },
-  {
-   "title": "gptlive12 with fullduplex video",
-   "ts": 1797869060.267129,
-   "url": "openai.com/index/introducing-gpt-live-1-2"
-  },
   {
    "title": "updating claudes constitution",
    "ts": 1797893891.315997,
@@ -242,6 +232,16 @@
    "title": "anthropic engineer confirms putting a trojan in claude desktop",
    "ts": 1798447821.065402,
    "url": "twitter.com/addyosmani/status/2137276318526148657"
+  },
+  {
+   "title": "6 ways to stick to your 2027 resolutions with search",
+   "ts": 1798487832.088954,
+   "url": "blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027"
+  },
+  {
+   "title": "anthropic is stealing researchers work and banning their accounts",
+   "ts": 1798487832.088954,
+   "url": "twitter.com/centendwiz/status/2137249654743941211"
   }
  ],
  "seen": {
@@ -1709,6 +1709,7 @@
    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
   ],
   "Google AI": [
+   "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -1727,8 +1728,7 @@
    "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -1833,11 +1833,12 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51086611",
+   "51080871",
    "51080837",
    "51079241",
    "51073598",
-   "51053188",
-   "51050528"
+   "51053188"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -3628,7 +3629,6 @@
    "https://developers.openai.com/codex/changelog/#codex-2026-09-25-app",
    "https://developers.openai.com/codex/changelog/#github-release-396234532",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-23-mobile",
-   "https://developers.openai.com/codex/changelog/#github-release-394258789",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-gpt-6-sol-luna",
    "https://developers.openai.com/codex/changelog/#github-release-394061815",
@@ -3762,6 +3762,8 @@
    "https://developers.openai.com/codex/changelog/#codex-2025-05-19"
   ],
   "Perplexity": [
+   "c7e791fa1bee5722",
+   "f40ba89f1f550d62",
    "46ce76395fa39368",
    "ad4073552e714881",
    "4c3c011a40f80b21",
@@ -3774,9 +3776,7 @@
    "993ed9f1a95290dc",
    "548e7c515e96f2b6",
    "ff9ed153b1d34949",
-   "584de0bb43b33e01",
-   "f6e689461c42fbd4",
-   "7c36d3044eba3912"
+   "584de0bb43b33e01"
   ]
  }
 }
