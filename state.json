@@ -6,10 +6,10 @@
   "Claude Platform": 1798023072.352301,
   "Cohere": 1797447085.784657,
   "Cohere Blog": 1798081754.81544,
-  "Gemini": 1797982206.846994,
+  "Gemini": 1798569816.508311,
   "Google AI": 1798487832.088954,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798541085.476983,
+  "Hacker News": 1798569816.508311,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,26 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "v21354",
-   "ts": 1797938516.515323,
-   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.354"
-  },
-  {
-   "title": "hebbia gets the right answer in 40 fewer steps with gpt63",
-   "ts": 1797938516.515323,
-   "url": "openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-  },
-  {
-   "title": "mistral discovery frontier ai in the hands of scientists",
-   "ts": 1797963181.780049,
-   "url": "mistral.ai/news/mistral-discovery"
-  },
-  {
-   "title": "from ai agents to human agency four trends to watch in 2027",
-   "ts": 1797963181.780049,
-   "url": "cohere.com/blog/from-ai-agents-to-human-agency"
-  },
   {
    "title": "bringing realtime security oversight to ai agents",
    "ts": 1797982206.846994,
@@ -237,6 +217,16 @@
    "title": "removing a fraud prevention test from claude",
    "ts": 1798541085.476983,
    "url": "support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "ts": 1798569816.508311,
+   "url": "blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"
+  },
+  {
+   "title": "anthropic removes claude feature that silently scanned your devices",
+   "ts": 1798569816.508311,
+   "url": "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
   }
  ],
  "seen": {
@@ -1682,6 +1672,7 @@
    "https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2"
   ],
   "Gemini": [
+   "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
@@ -1699,11 +1690,10 @@
    "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
    "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
-   "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
   ],
   "Google AI": [
+   "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -1721,9 +1711,7 @@
    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
   ],
   "Google DeepMind": [
    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -1828,6 +1816,7 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51101985",
    "51097445",
    "51093899",
    "51093851",
@@ -3622,18 +3611,13 @@
    "https://developers.openai.com/codex/changelog/#github-release-399499631",
    "https://developers.openai.com/codex/changelog/#github-release-398926954",
    "https://developers.openai.com/codex/changelog/#github-release-397962047",
-   "https://developers.openai.com/codex/changelog/#github-release-397006677",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-25-app",
-   "https://developers.openai.com/codex/changelog/#github-release-396234532",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-23-mobile",
-   "https://developers.openai.com/codex/changelog/#github-release-394258789",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-gpt-6-sol-luna",
    "https://developers.openai.com/codex/changelog/#github-release-394061815",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-18-mobile",
-   "https://developers.openai.com/codex/changelog/#github-release-391752266",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-17-app",
-   "https://developers.openai.com/codex/changelog/#github-release-391114314",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-16-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-codex-spark-deprecation",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-gpt-55-retirement",
