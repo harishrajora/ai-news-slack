@@ -9,7 +9,7 @@
   "Gemini": 1797982206.846994,
   "Google AI": 1798487832.088954,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798487832.088954,
+  "Hacker News": 1798512832.75537,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "updating claudes constitution",
-   "ts": 1797893891.315997,
-   "url": "anthropic.com/news/updating-claudes-constitution"
-  },
-  {
-   "title": "turn ideas into physical objects with claude 3d builds",
-   "ts": 1797893891.315997,
-   "url": "claude.com/resources/articles/claude-3d-builds"
-  },
   {
    "title": "70 of our most helpful tips and prompts of 2026",
    "ts": 1797911389.397828,
@@ -242,6 +232,16 @@
    "title": "anthropic is stealing researchers work and banning their accounts",
    "ts": 1798487832.088954,
    "url": "twitter.com/centendwiz/status/2137249654743941211"
+  },
+  {
+   "title": "check if claude desktops hidden device check ran on your computer",
+   "ts": 1798512832.75537,
+   "url": "github.com/layoutxml/umber-finch-check"
+  },
+  {
+   "title": "fraude  anthropic wall of shame",
+   "ts": 1798512832.75537,
+   "url": "edison-land.github.io/fraude"
   }
  ],
  "seen": {
@@ -1833,12 +1833,13 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51093899",
+   "51093851",
    "51086611",
    "51080871",
    "51080837",
    "51079241",
-   "51073598",
-   "51053188"
+   "51073598"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -3625,9 +3626,7 @@
    "https://developers.openai.com/codex/changelog/#github-release-399499631",
    "https://developers.openai.com/codex/changelog/#github-release-398926954",
    "https://developers.openai.com/codex/changelog/#github-release-397962047",
-   "https://developers.openai.com/codex/changelog/#github-release-397006677",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-25-app",
-   "https://developers.openai.com/codex/changelog/#github-release-396234532",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-23-mobile",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-gpt-6-sol-luna",
@@ -3762,8 +3761,8 @@
    "https://developers.openai.com/codex/changelog/#codex-2025-05-19"
   ],
   "Perplexity": [
-   "c7e791fa1bee5722",
    "f40ba89f1f550d62",
+   "c7e791fa1bee5722",
    "46ce76395fa39368",
    "ad4073552e714881",
    "4c3c011a40f80b21",
