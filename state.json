@@ -9,7 +9,7 @@
   "Gemini": 1797982206.846994,
   "Google AI": 1798487832.088954,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798512832.75537,
+  "Hacker News": 1798541085.476983,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "70 of our most helpful tips and prompts of 2026",
-   "ts": 1797911389.397828,
-   "url": "blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026"
-  },
-  {
-   "title": "from prompt to action agentic control of microduck in isaac sim and jetson orin nano",
-   "ts": 1797911389.397828,
-   "url": "huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-  },
   {
    "title": "v21354",
    "ts": 1797938516.515323,
@@ -242,6 +232,11 @@
    "title": "fraude  anthropic wall of shame",
    "ts": 1798512832.75537,
    "url": "edison-land.github.io/fraude"
+  },
+  {
+   "title": "removing a fraud prevention test from claude",
+   "ts": 1798541085.476983,
+   "url": "support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
   }
  ],
  "seen": {
@@ -1833,6 +1828,7 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51097445",
    "51093899",
    "51093851",
    "51086611",
@@ -3626,13 +3622,18 @@
    "https://developers.openai.com/codex/changelog/#github-release-399499631",
    "https://developers.openai.com/codex/changelog/#github-release-398926954",
    "https://developers.openai.com/codex/changelog/#github-release-397962047",
+   "https://developers.openai.com/codex/changelog/#github-release-397006677",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-25-app",
+   "https://developers.openai.com/codex/changelog/#github-release-396234532",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-23-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-394258789",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-22-gpt-6-sol-luna",
    "https://developers.openai.com/codex/changelog/#github-release-394061815",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-18-mobile",
+   "https://developers.openai.com/codex/changelog/#github-release-391752266",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-17-app",
+   "https://developers.openai.com/codex/changelog/#github-release-391114314",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-16-app",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-codex-spark-deprecation",
    "https://developers.openai.com/codex/changelog/#codex-2026-09-14-gpt-55-retirement",
