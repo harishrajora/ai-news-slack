@@ -9,7 +9,7 @@
   "Gemini": 1798569816.508311,
   "Google AI": 1798590257.619643,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798614478.28369,
+  "Hacker News": 1798644620.314344,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "claude platform release notes  december 21 2026",
-   "ts": 1798023072.352301,
-   "url": "platform.claude.com/docs/en/release-notes/overview#thinking-titles"
-  },
-  {
-   "title": "piloting a speed limit on ai selfimprovement",
-   "ts": 1798023072.352301,
-   "url": "anthropic.com/news/piloting-a-speed-limit"
-  },
   {
    "title": "claude opus 56 and claude sonnet 56",
    "ts": 1798048290.857042,
@@ -227,6 +217,11 @@
    "title": "why anthropic is a bad company",
    "ts": 1798614478.28369,
    "url": "osano.ai/words/anthropic-is-evil"
+  },
+  {
+   "title": "claude opus 56 silently sabotaged project over its own ethical judgments",
+   "ts": 1798644620.314344,
+   "url": "twitter.com/georgelubaretsi/status/2138044288638337072"
   }
  ],
  "seen": {
@@ -1818,6 +1813,7 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51114459",
    "51107845",
    "51105330",
    "51104148",
@@ -1828,8 +1824,7 @@
    "51086611",
    "51080871",
    "51080837",
-   "51079241",
-   "51073598"
+   "51079241"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
