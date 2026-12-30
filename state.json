@@ -9,7 +9,7 @@
   "Gemini": 1798569816.508311,
   "Google AI": 1798590257.619643,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798644620.314344,
+  "Hacker News": 1798666674.378951,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "claude opus 56 and claude sonnet 56",
-   "ts": 1798048290.857042,
-   "url": "anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-  },
-  {
-   "title": "up to 45x faster lfm3 on laptops and phones with dflash2 drafters",
-   "ts": 1798048290.857042,
-   "url": "huggingface.co/blog/liquidai/lfm3-dflash2"
-  },
   {
    "title": "introducing gpt62 cyber and cybercritical models in daybreak",
    "ts": 1798066162.174414,
@@ -222,6 +212,16 @@
    "title": "claude opus 56 silently sabotaged project over its own ethical judgments",
    "ts": 1798644620.314344,
    "url": "twitter.com/georgelubaretsi/status/2138044288638337072"
+  },
+  {
+   "title": "how llms work an intuitive and visual guide",
+   "ts": 1798666674.378951,
+   "url": "jonathanlhuang.com/llms"
+  },
+  {
+   "title": "spacex used anthropic ai to train grok",
+   "ts": 1798666674.378951,
+   "url": "nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
   }
  ],
  "seen": {
@@ -1813,6 +1813,8 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51121955",
+   "51120884",
    "51114459",
    "51107845",
    "51105330",
@@ -3751,6 +3753,7 @@
    "https://developers.openai.com/codex/changelog/#codex-2025-05-19"
   ],
   "Perplexity": [
+   "f27ba1a083b665ab",
    "a62a991cd343867e",
    "c0d856677dff0ce0",
    "f40ba89f1f550d62",
@@ -3764,8 +3767,7 @@
    "366c8c020ebd4f4c",
    "f31fc46e9d724e8c",
    "0098413a0c5924ce",
-   "993ed9f1a95290dc",
-   "548e7c515e96f2b6"
+   "993ed9f1a95290dc"
   ]
  }
 }
