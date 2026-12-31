@@ -9,8 +9,8 @@
   "Gemini": 1798569816.508311,
   "Google AI": 1798590257.619643,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798739359.166999,
-  "Hugging Face": 1798048290.857042,
+  "Hacker News": 1798759560.955415,
+  "Hugging Face": 1798759560.955415,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
   "OpenAI": 1798236556.69823,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "v21357",
-   "ts": 1798152305.870571,
-   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.357"
-  },
-  {
-   "title": "an update on openais approach to safety cases",
-   "ts": 1798152305.870571,
-   "url": "openai.com/index/openai-safety-cases-update"
-  },
   {
    "title": "december 2026",
    "ts": 1798167544.064122,
@@ -192,6 +182,16 @@
    "title": "claude sift beacon evidence",
    "ts": 1798739359.166999,
    "url": "github.com/davidbellamy/claude-sift-beacon-evidence"
+  },
+  {
+   "title": "agentic resource discovery 10 and banyan connecting agents to the worlds open data",
+   "ts": 1798759560.955415,
+   "url": "huggingface.co/blog/agentic-resource-discovery"
+  },
+  {
+   "title": "grok 5",
+   "ts": 1798759560.955415,
+   "url": "spacexsi.com/news/grok-5"
   }
  ],
  "seen": {
@@ -1783,6 +1783,8 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51138528",
+   "51134890",
    "51130170",
    "51127182",
    "51121955",
@@ -1792,11 +1794,10 @@
    "51105330",
    "51104148",
    "51101985",
-   "51097445",
-   "51093899",
-   "51093851"
+   "51097445"
   ],
   "Hugging Face": [
+   "https://huggingface.co/blog/agentic-resource-discovery",
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -1895,8 +1896,7 @@
    "https://huggingface.co/blog/train-multi-vector-encoder",
    "https://huggingface.co/blog/ibm-granite/granite-4-2",
    "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
-   "https://huggingface.co/blog/gradio-workflow-guide",
-   "https://huggingface.co/blog/pwc-search"
+   "https://huggingface.co/blog/gradio-workflow-guide"
   ],
   "Microsoft AI": [
    "https://news.microsoft.com/source/?p=26637",
