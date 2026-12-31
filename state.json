@@ -9,7 +9,7 @@
   "Gemini": 1798569816.508311,
   "Google AI": 1798590257.619643,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798710512.26097,
+  "Hacker News": 1798739359.166999,
   "Hugging Face": 1798048290.857042,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,26 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "introducing openai voyager",
-   "ts": 1798109515.927818,
-   "url": "openai.com/index/voyager"
-  },
-  {
-   "title": "v21356",
-   "ts": 1798109515.927818,
-   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.356"
-  },
-  {
-   "title": "claude sabotaged latest strata release",
-   "ts": 1798133922.743005,
-   "url": "nitter.ip6arpa.uk/coldniko/status/2134318279757865235"
-  },
-  {
-   "title": "opening an openai office in canada",
-   "ts": 1798133922.743005,
-   "url": "openai.com/index/opening-an-openai-office-in-canada"
-  },
   {
    "title": "v21357",
    "ts": 1798152305.870571,
@@ -207,6 +187,11 @@
    "title": "anthropic replaced the spyware umber finch with another glistening summit",
    "ts": 1798710512.26097,
    "url": "reddit.com/r/anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another"
+  },
+  {
+   "title": "claude sift beacon evidence",
+   "ts": 1798739359.166999,
+   "url": "github.com/davidbellamy/claude-sift-beacon-evidence"
   }
  ],
  "seen": {
@@ -1798,6 +1783,7 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51130170",
    "51127182",
    "51121955",
    "51120884",
@@ -1808,8 +1794,7 @@
    "51101985",
    "51097445",
    "51093899",
-   "51093851",
-   "51086611"
+   "51093851"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
