@@ -9,7 +9,7 @@
   "Gemini": 1798569816.508311,
   "Google AI": 1798590257.619643,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798759560.955415,
+  "Hacker News": 1798775903.19165,
   "Hugging Face": 1798759560.955415,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "december 2026",
-   "ts": 1798167544.064122,
-   "url": "docs.perplexity.ai/docs/resources/changelog#december-2026"
-  },
-  {
-   "title": "claude wont finish an xss audit on my own website without defense access",
-   "ts": 1798167544.064122,
-   "url": "comentr.com/aiml/01mae52zvhw781p059b8jc3b27"
-  },
   {
    "title": "the new chatgpt for financial services gets smarter with gpt63 astra",
    "ts": 1798193712.077127,
@@ -192,6 +182,16 @@
    "title": "grok 5",
    "ts": 1798759560.955415,
    "url": "spacexsi.com/news/grok-5"
+  },
+  {
+   "title": "every new democrat in the house has campaign money from people at anthropic",
+   "ts": 1798775903.19165,
+   "url": "github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic"
+  },
+  {
+   "title": "opus 56 refuses to engage in jokes about anthropic or dario",
+   "ts": 1798775903.19165,
+   "url": "twitter.com/thdxr/status/2138493207973376212"
   }
  ],
  "seen": {
@@ -1783,6 +1783,8 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51138850",
+   "51137223",
    "51138528",
    "51134890",
    "51130170",
@@ -1793,8 +1795,7 @@
    "51107845",
    "51105330",
    "51104148",
-   "51101985",
-   "51097445"
+   "51101985"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/agentic-resource-discovery",
