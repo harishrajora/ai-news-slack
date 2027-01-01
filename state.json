@@ -19,16 +19,6 @@
  },
  "recent": [
   {
-   "title": "the new chatgpt for financial services gets smarter with gpt63 astra",
-   "ts": 1798193712.077127,
-   "url": "openai.com/index/chatgpt-financial-services-updates"
-  },
-  {
-   "title": "v21358",
-   "ts": 1798193712.077127,
-   "url": "github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
    "title": "anthropic is speedrunning the trust problem",
    "ts": 1798219329.634363,
    "url": "news.ycombinator.com/item"
@@ -1783,9 +1773,10 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51139409",
    "51138850",
-   "51137223",
    "51138528",
+   "51137223",
    "51134890",
    "51130170",
    "51127182",
@@ -1794,8 +1785,7 @@
    "51114459",
    "51107845",
    "51105330",
-   "51104148",
-   "51101985"
+   "51104148"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/agentic-resource-discovery",
