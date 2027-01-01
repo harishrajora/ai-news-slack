@@ -9,7 +9,7 @@
   "Gemini": 1798569816.508311,
   "Google AI": 1798590257.619643,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798775903.19165,
+  "Hacker News": 1798835231.595993,
   "Hugging Face": 1798759560.955415,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "anthropic is speedrunning the trust problem",
-   "ts": 1798219329.634363,
-   "url": "news.ycombinator.com/item"
-  },
-  {
-   "title": "animating worlds",
-   "ts": 1798219329.634363,
-   "url": "openai.com/index/animating-worlds"
-  },
   {
    "title": "a sonnet for another machine",
    "ts": 1798236556.69823,
@@ -182,6 +172,11 @@
    "title": "opus 56 refuses to engage in jokes about anthropic or dario",
    "ts": 1798775903.19165,
    "url": "twitter.com/thdxr/status/2138493207973376212"
+  },
+  {
+   "title": "tell hn you cant ever change your anthropic email",
+   "ts": 1798835231.595993,
+   "url": "news.ycombinator.com/item"
   }
  ],
  "seen": {
@@ -1773,6 +1768,7 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51145835",
    "51139409",
    "51138850",
    "51138528",
@@ -1782,10 +1778,7 @@
    "51127182",
    "51121955",
    "51120884",
-   "51114459",
-   "51107845",
-   "51105330",
-   "51104148"
+   "51114459"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/agentic-resource-discovery",
