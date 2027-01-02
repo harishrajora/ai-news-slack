@@ -19,16 +19,6 @@
  },
  "recent": [
   {
-   "title": "a sonnet for another machine",
-   "ts": 1798236556.69823,
-   "url": "openai.com/index/surprising-agent-behavior-in-eim1"
-  },
-  {
-   "title": "claude 56 kills guaranteed json outputs and bills you when it fails",
-   "ts": 1798236556.69823,
-   "url": "notebookcheck.net/anthropic-announces-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-it-fails.1485918.0.html"
-  },
-  {
    "title": "show hn inferrax  rust and metal 41 llm engine running 95b moe in 23 gib",
    "ts": 1798252538.576393,
    "url": "github.com/erfanzar/inferrex"
