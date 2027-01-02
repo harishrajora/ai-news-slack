@@ -9,7 +9,7 @@
   "Gemini": 1798569816.508311,
   "Google AI": 1798590257.619643,
   "Google DeepMind": 1798390478.342936,
-  "Hacker News": 1798835231.595993,
+  "Hacker News": 1798878284.108231,
   "Hugging Face": 1798759560.955415,
   "Microsoft AI": 1796496907.87128,
   "Mistral AI": 1797963181.780049,
@@ -18,16 +18,6 @@
   "Perplexity": 1798167544.064122
  },
  "recent": [
-  {
-   "title": "show hn inferrax  rust and metal 41 llm engine running 95b moe in 23 gib",
-   "ts": 1798252538.576393,
-   "url": "github.com/erfanzar/inferrex"
-  },
-  {
-   "title": "jensen huang says nvidia will now be a frontier ai model company",
-   "ts": 1798252538.576393,
-   "url": "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
-  },
   {
    "title": "openai has banned composing music in codex",
    "ts": 1798275623.230699,
@@ -167,6 +157,11 @@
    "title": "tell hn you cant ever change your anthropic email",
    "ts": 1798835231.595993,
    "url": "news.ycombinator.com/item"
+  },
+  {
+   "title": "spacex takes ownership of all inputs to grok",
+   "ts": 1798878284.108231,
+   "url": "twitter.com/senerman/status/2138786177440219534"
   }
  ],
  "seen": {
@@ -1758,6 +1753,7 @@
    "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable/"
   ],
   "Hacker News": [
+   "51149357",
    "51145835",
    "51139409",
    "51138850",
@@ -1767,8 +1763,7 @@
    "51130170",
    "51127182",
    "51121955",
-   "51120884",
-   "51114459"
+   "51120884"
   ],
   "Hugging Face": [
    "https://huggingface.co/blog/agentic-resource-discovery",
